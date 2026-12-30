@@ -63,6 +63,7 @@
 - anything: n iː then thing
 - thanks: th ks
 - but: the b sign with a short line through the upright
+- it is: the ts sign
 - isn't: s then the n't sign
 - aren't: r then the n't sign
 - can't: k then the n't sign

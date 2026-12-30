@@ -587,6 +587,15 @@
    "example": "thanks"
   },
   {
+   "name": "kst",
+   "group": "blend",
+   "width": 440,
+   "path": "M60 520 L220 696 L380 520 M80 608 L200 608",
+   "sound": "kst",
+   "example": "next",
+   "code": "E0AD"
+  },
+  {
    "name": "ld",
    "group": "blend",
    "width": 340,
@@ -905,8 +914,8 @@
   {
    "name": "it is",
    "group": "word",
-   "width": 364,
-   "path": "M60 558 L304 558 M234 440 L70 692 M164 560 L240 676",
+   "width": 320,
+   "path": "M60 700 L260 480 M100 590 L220 590",
    "code": "E06E"
   },
   {
