@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.DS_Store
+backups/
+preview_alex_edit.svg
+proposals/symbols.backup-*.json

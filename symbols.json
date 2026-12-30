@@ -1,0 +1,1102 @@
+{
+ "_grid": "Each path is SVG path data for the pen's centre line, in a box `width` wide. y runs downward: 200 = tall top, 400 = short top, 700 = baseline, 900 = descender.",
+ "symbols": [
+  {
+   "name": "k",
+   "group": "consonant",
+   "width": 320,
+   "path": "M260 420 L60 550 L260 680",
+   "code": "E000",
+   "sound": "k",
+   "example": "kit"
+  },
+  {
+   "name": "g",
+   "group": "consonant",
+   "width": 340,
+   "path": "M280 440 C180 370 60 440 60 560 C60 690 190 730 280 650",
+   "code": "E001",
+   "sound": "ɡ",
+   "example": "go"
+  },
+  {
+   "name": "r",
+   "group": "consonant",
+   "width": 300,
+   "path": "M70 660 C60 480 140 420 250 440",
+   "code": "E002",
+   "sound": "ɹ",
+   "example": "red"
+  },
+  {
+   "name": "l",
+   "group": "consonant",
+   "width": 320,
+   "path": "M60 420 L60 680 L260 680",
+   "code": "E003",
+   "sound": "l",
+   "example": "let"
+  },
+  {
+   "name": "n",
+   "group": "consonant",
+   "width": 260,
+   "path": "M70 550 L190 550",
+   "code": "E004",
+   "sound": "n",
+   "example": "net"
+  },
+  {
+   "name": "m",
+   "group": "consonant",
+   "width": 440,
+   "path": "M60 550 L380 550",
+   "code": "E005",
+   "sound": "m",
+   "example": "met"
+  },
+  {
+   "name": "t",
+   "group": "consonant",
+   "width": 320,
+   "path": "M60 700 L260 480",
+   "code": "E006",
+   "sound": "t",
+   "example": "top"
+  },
+  {
+   "name": "d",
+   "group": "consonant",
+   "width": 320,
+   "path": "M60 700 L260 480 C260 480 239 449 214 453 C197 456 185 468 183 485 C180 506 203 539 203 539",
+   "code": "E007",
+   "sound": "d",
+   "example": "dog"
+  },
+  {
+   "name": "th",
+   "group": "consonant",
+   "width": 320,
+   "path": "M60 700 L260 480 M200 630 L260 480",
+   "code": "E008",
+   "sound": "θ / ð",
+   "example": "thin, this"
+  },
+  {
+   "name": "p",
+   "group": "consonant",
+   "width": 320,
+   "path": "M90 880 L130 560 C150 380 290 420 260 540 C240 620 160 640 120 610",
+   "code": "E009",
+   "sound": "p",
+   "example": "pet"
+  },
+  {
+   "name": "b",
+   "group": "consonant",
+   "width": 320,
+   "path": "M130 250 C90 430 70 560 90 640 C130 750 270 690 260 580 C250 480 130 500 90 610",
+   "code": "E00A",
+   "sound": "b",
+   "example": "bed"
+  },
+  {
+   "name": "f",
+   "group": "consonant",
+   "width": 220,
+   "path": "M120 500 C150 550 140 600 80 660",
+   "code": "E00B",
+   "sound": "f",
+   "example": "fan"
+  },
+  {
+   "name": "v",
+   "group": "consonant",
+   "width": 280,
+   "path": "M80 350 C240 450 240 600 80 730",
+   "code": "E00C",
+   "sound": "v",
+   "example": "van"
+  },
+  {
+   "name": "j",
+   "group": "consonant",
+   "width": 260,
+   "path": "M180 480 C200 620 170 730 60 760",
+   "code": "E00D",
+   "sound": "dʒ",
+   "example": "jam"
+  },
+  {
+   "name": "s",
+   "group": "consonant",
+   "width": 300,
+   "path": "M60 500 L240 640",
+   "code": "E00E",
+   "sound": "s",
+   "example": "sit"
+  },
+  {
+   "name": "h",
+   "group": "consonant",
+   "width": 155,
+   "path": "M77 275 C77 275 95 302 92 319 C89 337 60 359 60 359",
+   "code": "E00F",
+   "sound": "h",
+   "example": "hat"
+  },
+  {
+   "name": "ch",
+   "group": "consonant",
+   "width": 320,
+   "path": "M60 420 L260 550 L60 680",
+   "code": "E010",
+   "sound": "tʃ",
+   "example": "chip"
+  },
+  {
+   "name": "sh",
+   "group": "consonant",
+   "width": 260,
+   "path": "M60 380 L170 690 L190 560",
+   "code": "E011",
+   "sound": "ʃ",
+   "example": "ship"
+  },
+  {
+   "name": "ng",
+   "group": "consonant",
+   "width": 350,
+   "path": "M60 530 L290 530 C223 545 154 557 149 611 C143 669 220 680 290 680",
+   "code": "E012",
+   "sound": "ŋ",
+   "example": "sing"
+  },
+  {
+   "name": "z",
+   "group": "consonant",
+   "width": 380,
+   "path": "M60 420 L320 680 M190 550 L60 680",
+   "code": "E013",
+   "sound": "z",
+   "example": "zoo"
+  },
+  {
+   "name": "ae",
+   "sound": "æ",
+   "example": "pat",
+   "group": "vowel",
+   "width": 460,
+   "path": "M60 600 C100 470 180 470 230 560 C280 650 360 650 400 520",
+   "code": "E014"
+  },
+  {
+   "name": "ah",
+   "sound": "ɑː",
+   "example": "father",
+   "group": "vowel",
+   "width": 320,
+   "path": "M60 390 L260 390 M160 470 C121 470 90 501 90 540 C90 579 121 610 160 610 C199 610 230 579 230 540 C230 501 199 470 160 470 Z",
+   "code": "E015"
+  },
+  {
+   "name": "ey",
+   "sound": "eɪ",
+   "example": "face",
+   "group": "vowel",
+   "width": 340,
+   "path": "M170 420 C100 420 60 480 60 550 C60 630 100 690 170 690 C240 690 280 630 280 550 C280 480 240 420 170 420 Z M60 550 L280 550",
+   "code": "E016"
+  },
+  {
+   "name": "ih",
+   "sound": "ɪ",
+   "example": "fit",
+   "group": "vowel",
+   "width": 220,
+   "path": "M110 500 C80 500 60 520 60 550 C60 580 80 600 110 600 C140 600 160 580 160 550 C160 520 140 500 110 500 Z",
+   "code": "E017"
+  },
+  {
+   "name": "eh",
+   "sound": "ɛ",
+   "example": "dress",
+   "group": "vowel",
+   "width": 300,
+   "path": "M230 440 C130 390 60 470 100 520 C120 550 170 550 200 545 C120 540 60 580 70 630 C90 710 190 700 240 660",
+   "code": "E018"
+  },
+  {
+   "name": "iy",
+   "sound": "iː",
+   "example": "fleece",
+   "group": "vowel",
+   "width": 122,
+   "path": "M60 500 L62 506",
+   "code": "E019"
+  },
+  {
+   "name": "oh",
+   "sound": "oʊ",
+   "example": "goat",
+   "group": "vowel",
+   "width": 320,
+   "path": "M160 470 C121 470 90 501 90 540 C90 579 121 610 160 610 C199 610 230 579 230 540 C230 501 199 470 160 470 Z M60 690 L260 690",
+   "code": "E01A"
+  },
+  {
+   "name": "uh",
+   "sound": "ʌ",
+   "example": "cut",
+   "group": "vowel",
+   "width": 300,
+   "path": "M60 660 L150 470 L240 660",
+   "code": "E01B"
+  },
+  {
+   "name": "uu",
+   "sound": "ʊ",
+   "example": "put",
+   "group": "vowel",
+   "width": 300,
+   "path": "M60 680 L150 510 L240 680 M60 420 L240 420",
+   "code": "E01C"
+  },
+  {
+   "name": "oy",
+   "sound": "ɔɪ",
+   "example": "choice",
+   "group": "vowel",
+   "width": 260,
+   "path": "M130 430 C91 430 60 461 60 500 C60 539 91 570 130 570 C169 570 200 539 200 500 C200 461 169 430 130 430 Z M130 430 L130 820",
+   "code": "E01D"
+  },
+  {
+   "name": "ay",
+   "sound": "aɪ",
+   "example": "I",
+   "group": "vowel",
+   "width": 120,
+   "path": "M60 500 L60 660",
+   "code": "E01E"
+  },
+  {
+   "name": "oo",
+   "sound": "uː",
+   "example": "choose",
+   "group": "vowel",
+   "width": 300,
+   "path": "M70 470 C60 620 90 690 140 680 C200 660 220 560 230 470",
+   "code": "E01F"
+  },
+  {
+   "name": "wi",
+   "sound": "wɪ",
+   "example": "quick",
+   "group": "vowel",
+   "width": 300,
+   "path": "M70 500 C60 630 90 690 140 685 C200 670 220 590 230 500 M145 390 L150 400",
+   "code": "E020"
+  },
+  {
+   "name": "ds",
+   "group": "blend",
+   "width": 328,
+   "path": "M60 700 L260 480 C260 480 239 449 214 453 C197 456 185 468 183 485 C180 506 203 539 203 539 M206 537 L268 594",
+   "code": "E022",
+   "sound": "dz",
+   "example": "adds"
+  },
+  {
+   "name": "ts",
+   "group": "blend",
+   "width": 280,
+   "path": "M220 480 L60 680 M124 600 L200 680",
+   "code": "E023",
+   "sound": "ts",
+   "example": "cats"
+  },
+  {
+   "name": "st",
+   "group": "blend",
+   "width": 360,
+   "path": "M60 540 L140 680 L300 480",
+   "code": "E024",
+   "sound": "st",
+   "example": "stop"
+  },
+  {
+   "name": "str",
+   "group": "blend",
+   "width": 360,
+   "path": "M60 530 L300 530 L140 670 Z",
+   "code": "E025",
+   "sound": "stɹ",
+   "example": "string"
+  },
+  {
+   "name": "tion",
+   "group": "blend",
+   "width": 480,
+   "path": "M60 540 L90 680 C90 560 130 500 220 510 C290 520 340 530 420 500",
+   "code": "E026",
+   "sound": "ʃən",
+   "example": "nation"
+  },
+  {
+   "name": "sk",
+   "group": "blend",
+   "width": 210,
+   "path": "M80 420 L150 560 L80 580 L130 690",
+   "code": "E027",
+   "sound": "sk",
+   "example": "sky"
+  },
+  {
+   "name": "skr",
+   "group": "blend",
+   "width": 310,
+   "path": "M80 360 L150 500 L80 520 L150 670 C150 610 190 590 250 590",
+   "code": "E028",
+   "sound": "skɹ",
+   "example": "screen"
+  },
+  {
+   "name": "kr",
+   "group": "blend",
+   "width": 430,
+   "path": "M230 450 L60 550 L230 650 M250 680 C250 600 290 570 370 580",
+   "code": "E029",
+   "sound": "kɹ",
+   "example": "cry"
+  },
+  {
+   "name": "gr",
+   "group": "blend",
+   "width": 440,
+   "path": "M260 470 C180 410 60 460 60 560 C60 680 180 710 260 660 M260 660 C260 580 300 550 380 560",
+   "code": "E02A",
+   "sound": "ɡɹ",
+   "example": "green"
+  },
+  {
+   "name": "thr",
+   "group": "blend",
+   "width": 466,
+   "path": "M60 700 L260 480 M406 484 L303 564 L260 480",
+   "code": "E02B",
+   "sound": "θɹ",
+   "example": "three"
+  },
+  {
+   "name": "nd",
+   "group": "blend",
+   "width": 448,
+   "path": "M190 680 L388 458 C388 458 367 427 342 431 C325 434 313 446 311 463 C308 484 331 517 331 517 M60 680 L190 680",
+   "code": "E02C",
+   "sound": "nd",
+   "example": "hand"
+  },
+  {
+   "name": "nt",
+   "group": "blend",
+   "width": 380,
+   "path": "M60 680 L200 680 L320 540",
+   "code": "E02D",
+   "sound": "nt",
+   "example": "went"
+  },
+  {
+   "name": "mn",
+   "group": "blend",
+   "width": 406,
+   "path": "M60 520 L340 520 M218 580 L346 580",
+   "code": "E02F",
+   "sound": "mn",
+   "example": "amnesty"
+  },
+  {
+   "name": "nm",
+   "group": "blend",
+   "width": 440,
+   "path": "M60 520 L180 520 M60 580 L380 580",
+   "code": "E030",
+   "sound": "nm",
+   "example": "enmity"
+  },
+  {
+   "name": "tr",
+   "group": "blend",
+   "width": 350,
+   "path": "M60 680 C180 660 300 550 270 480 C240 430 160 500 150 590 C140 690 230 710 290 660",
+   "code": "E033",
+   "sound": "tɹ",
+   "example": "tree"
+  },
+  {
+   "name": "rt",
+   "group": "blend",
+   "width": 377,
+   "path": "M60 688 L190 500 C240 430 317 529 277 599 C247 659 112 702 62 687",
+   "code": "E034",
+   "sound": "ɹt",
+   "example": "art"
+  },
+  {
+   "name": "br",
+   "group": "blend",
+   "width": 387,
+   "path": "M120 250 C80 430 60 560 80 640 C114 733 236 657 261 574 C264 565 197 590 190 563 C185 544 327 558 327 552",
+   "code": "E035",
+   "sound": "bɹ",
+   "example": "brown"
+  },
+  {
+   "name": "bl",
+   "group": "blend",
+   "width": 450,
+   "path": "M130 250 C90 430 70 560 90 640 C130 750 270 690 260 580 C250 480 130 500 90 610 M140 700 L390 690",
+   "code": "E036",
+   "sound": "bl",
+   "example": "blue"
+  },
+  {
+   "name": "pr",
+   "group": "blend",
+   "width": 380,
+   "path": "M70 820 L130 430 L320 430",
+   "code": "E037",
+   "sound": "pɹ",
+   "example": "price"
+  },
+  {
+   "name": "pl",
+   "group": "blend",
+   "width": 340,
+   "path": "M130 420 L80 800 M105 610 L280 610",
+   "code": "E038",
+   "sound": "pl",
+   "example": "play"
+  },
+  {
+   "name": "kl",
+   "group": "blend",
+   "width": 340,
+   "path": "M269 443 L60 498 L269 544 M280 544 L71 599 L280 645",
+   "code": "E039",
+   "sound": "kl",
+   "example": "clean"
+  },
+  {
+   "name": "sl",
+   "group": "blend",
+   "width": 420,
+   "path": "M130 450 C90 540 60 630 100 670 C170 640 310 530 260 500 C210 480 130 590 100 670 C170 700 270 690 360 695",
+   "code": "E03A",
+   "sound": "sl",
+   "example": "slow"
+  },
+  {
+   "name": "rl",
+   "group": "blend",
+   "width": 460,
+   "path": "M60 660 C60 520 120 460 240 480 L240 660 L400 660",
+   "code": "E03B",
+   "sound": "ɹl",
+   "example": "Carl"
+  },
+  {
+   "name": "lr",
+   "group": "blend",
+   "width": 370,
+   "path": "M60 460 L60 640 C60 690 90 690 190 680 C180 580 220 540 310 550",
+   "code": "E03C",
+   "sound": "lɹ",
+   "example": "walrus"
+  },
+  {
+   "name": "rs",
+   "group": "blend",
+   "width": 340,
+   "path": "M60 670 C60 500 130 450 210 480 L280 670",
+   "code": "E03D",
+   "sound": "ɹs",
+   "example": "horse"
+  },
+  {
+   "name": "ns",
+   "group": "blend",
+   "width": 370,
+   "path": "M60 500 L240 500 L310 660",
+   "code": "E03E",
+   "sound": "ns",
+   "example": "fence"
+  },
+  {
+   "name": "fr",
+   "group": "blend",
+   "width": 350,
+   "path": "M70 480 C150 480 220 580 210 650 C200 720 90 720 100 640 C110 570 200 520 290 440",
+   "code": "E03F",
+   "sound": "fɹ",
+   "example": "from"
+  },
+  {
+   "name": "wu",
+   "sound": "wʌ",
+   "example": "what",
+   "group": "vowel",
+   "width": 360,
+   "path": "M60 590 C70 680 120 690 160 630 L240 470 L300 660",
+   "code": "E040"
+  },
+  {
+   "name": "ow",
+   "sound": "aʊ",
+   "example": "shout",
+   "group": "vowel",
+   "width": 450,
+   "path": "M200 420 C125 420 65 480 65 555 C65 630 125 690 200 690 C276 690 335 630 335 555 C335 480 276 420 200 420 Z M122 449 C122 449 171 498 208 509 C252 523 269 518 309 503 C348 488 391 431 391 431",
+   "code": "E041"
+  },
+  {
+   "name": "-cious",
+   "group": "ending",
+   "width": 324,
+   "path": "M140 520 L264 668 L60 550 L167 687",
+   "code": "E042"
+  },
+  {
+   "name": "have",
+   "group": "ending",
+   "width": 360,
+   "path": "M110 390 C220 340 300 430 270 560 C240 700 90 720 90 620 C90 540 200 520 265 575",
+   "code": "E043"
+  },
+  {
+   "name": "have to",
+   "group": "ending",
+   "width": 370,
+   "path": "M80 390 C190 340 270 430 240 560 C210 700 60 720 60 620 C60 540 170 520 235 575 M130 440 L310 390",
+   "code": "E044"
+  },
+  {
+   "name": "haven't",
+   "group": "ending",
+   "width": 422,
+   "path": "M80 390 C190 340 270 430 240 560 C210 700 60 720 60 620 C60 540 170 520 235 575 M60 730 L270 730 L362 515",
+   "code": "E045"
+  },
+  {
+   "name": "-ite/-ide",
+   "group": "ending",
+   "width": 461,
+   "path": "M278 693 L401 558 C401 558 388 539 373 542 C362 544 355 551 354 561 C352 574 366 595 366 595 M70 348 L60 680 L175 578 M292 356 L282 688",
+   "code": "E047"
+  },
+  {
+   "name": "-ment",
+   "group": "ending",
+   "width": 444,
+   "path": "M60 415 L384 415 C384 415 348 348 317 349 C266 351 273 473 273 473",
+   "code": "E048"
+  },
+  {
+   "name": "-ive",
+   "group": "ending",
+   "width": 220,
+   "path": "M80 410 C180 500 180 610 80 700",
+   "code": "E04A"
+  },
+  {
+   "name": "-mance",
+   "group": "ending",
+   "width": 444,
+   "path": "M60 560 L384 561 C384 561 348 627 317 626 C266 624 273 502 273 502",
+   "code": "E04C"
+  },
+  {
+   "name": "-ion/-ian",
+   "group": "ending",
+   "width": 338,
+   "path": "M60 471 L278 471 M95 653 L185 483 L275 653",
+   "code": "E04D"
+  },
+  {
+   "name": "-ning",
+   "group": "ending",
+   "width": 350,
+   "path": "M100 450 L220 450 M60 530 L290 530 C223 545 154 557 149 611 C143 669 220 680 290 680",
+   "code": "E04E"
+  },
+  {
+   "name": "n't",
+   "group": "word",
+   "width": 320,
+   "path": "M60 690 L180 690 L260 580",
+   "code": "E050"
+  },
+  {
+   "name": "-ed",
+   "group": "word",
+   "width": 210,
+   "path": "M60 650 L150 550",
+   "code": "E051"
+  },
+  {
+   "name": "-s",
+   "group": "word",
+   "width": 160,
+   "path": "M60 520 L100 560",
+   "code": "E052"
+  },
+  {
+   "name": "am",
+   "group": "word",
+   "width": 440,
+   "path": "M60 550 L380 550",
+   "code": "E053"
+  },
+  {
+   "name": "on",
+   "group": "word",
+   "width": 320,
+   "path": "M60 390 L260 390 M160 470 C121 470 90 501 90 540 C90 579 121 610 160 610 C199 610 230 579 230 540 C230 501 199 470 160 470 Z",
+   "code": "E054"
+  },
+  {
+   "name": "no",
+   "group": "word",
+   "width": 320,
+   "path": "M160 470 C121 470 90 501 90 540 C90 579 121 610 160 610 C199 610 230 579 230 540 C230 501 199 470 160 470 Z M60 690 L260 690",
+   "code": "E090"
+  },
+  {
+   "name": "if",
+   "group": "word",
+   "width": 190,
+   "path": "M100 500 C130 550 120 600 60 660",
+   "code": "E056"
+  },
+  {
+   "name": "has to",
+   "group": "word",
+   "width": 427,
+   "path": "M178 542 C161 512 140 502 118 502 C85 504 60 542 60 579 C60 625 93 650 123 650 C163 650 161 579 178 542 C206 579 233 625 269 645 L367 542",
+   "code": "E057"
+  },
+  {
+   "name": "hasn't",
+   "group": "word",
+   "width": 422,
+   "path": "M181 577 C163 547 140 537 120 537 C85 539 60 577 60 617 C60 662 93 687 120 690 C161 690 161 615 181 577 C201 617 233 655 264 677 M60 730 L270 730 L362 515",
+   "code": "E058"
+  },
+  {
+   "name": "did",
+   "group": "word",
+   "width": 360,
+   "path": "M60 690 L160 460 M200 690 L300 460 M90 575 L280 575",
+   "code": "E059"
+  },
+  {
+   "name": "didn't",
+   "group": "word",
+   "width": 470,
+   "path": "M60 690 L160 460 M200 690 L300 460 M90 575 L280 575 M80 730 L320 730 L410 610",
+   "code": "E05A"
+  },
+  {
+   "name": "he did",
+   "group": "word",
+   "width": 455,
+   "path": "M77 275 C77 275 95 302 92 319 C89 337 60 359 60 359 M155 690 L255 460 M295 690 L395 460 M185 575 L375 575",
+   "code": "E05B"
+  },
+  {
+   "name": "he didn't",
+   "group": "word",
+   "width": 565,
+   "path": "M77 275 C77 275 95 302 92 319 C89 337 60 359 60 359 M155 690 L255 460 M295 690 L395 460 M185 575 L375 575 M175 730 L415 730 L505 610",
+   "code": "E05C"
+  },
+  {
+   "name": "she did",
+   "group": "word",
+   "width": 550,
+   "path": "M60 380 L170 690 L190 560 M250 690 L350 460 M390 690 L490 460 M280 575 L470 575",
+   "code": "E05D"
+  },
+  {
+   "name": "she didn't",
+   "group": "word",
+   "width": 660,
+   "path": "M60 380 L170 690 L190 560 M250 690 L350 460 M390 690 L490 460 M280 575 L470 575 M270 730 L510 730 L600 610",
+   "code": "E05E"
+  },
+  {
+   "name": "do",
+   "group": "word",
+   "width": 270,
+   "path": "M190 420 C110 500 60 610 90 660 C120 710 210 660 190 620 C170 590 120 600 100 630",
+   "code": "E05F"
+  },
+  {
+   "name": "don't",
+   "group": "word",
+   "width": 390,
+   "path": "M60 500 L90 690 L230 690 L330 520",
+   "code": "E060"
+  },
+  {
+   "name": "does",
+   "group": "word",
+   "width": 300,
+   "path": "M180 440 L60 690 L240 690",
+   "code": "E061"
+  },
+  {
+   "name": "doesn't",
+   "group": "word",
+   "width": 440,
+   "path": "M180 440 L60 690 L240 690 L200 520 M240 690 L300 690 L380 540",
+   "code": "E062"
+  },
+  {
+   "name": "will",
+   "group": "word",
+   "width": 360,
+   "path": "M60 700 L130 470 L300 470 L260 700",
+   "code": "E063"
+  },
+  {
+   "name": "won't",
+   "group": "word",
+   "width": 500,
+   "path": "M60 700 L130 470 L300 470 L260 700 M130 660 L360 660 L440 560",
+   "code": "E064"
+  },
+  {
+   "name": "he will",
+   "group": "word",
+   "width": 360,
+   "path": "M60 700 L130 470 L300 470 L260 700 M180 560 L170 650",
+   "code": "E065"
+  },
+  {
+   "name": "he won't",
+   "group": "word",
+   "width": 500,
+   "path": "M60 700 L130 470 L300 470 L260 700 M180 560 L170 650 M130 660 L360 660 L440 560",
+   "code": "E066"
+  },
+  {
+   "name": "she will",
+   "group": "word",
+   "width": 360,
+   "path": "M60 700 L230 450 L300 470 L270 690 M230 450 L230 690",
+   "code": "E067"
+  },
+  {
+   "name": "she won't",
+   "group": "word",
+   "width": 500,
+   "path": "M60 700 L230 450 L300 470 L270 690 M230 450 L230 690 M230 690 L360 690 L440 570",
+   "code": "E068"
+  },
+  {
+   "name": "can",
+   "group": "word",
+   "width": 320,
+   "path": "M260 420 L60 550 L260 680 M230 555 L232 562",
+   "code": "E069"
+  },
+  {
+   "name": "can't",
+   "group": "word",
+   "width": 500,
+   "path": "M260 420 L60 550 L260 680 M170 560 L260 560 M250 690 L360 690 L440 580",
+   "code": "E06A"
+  },
+  {
+   "name": "for",
+   "group": "word",
+   "width": 440,
+   "path": "M100 500 C130 550 120 600 60 660 M200 660 C190 480 270 420 380 440",
+   "code": "E06B"
+  },
+  {
+   "name": "me",
+   "group": "word",
+   "width": 392,
+   "path": "M60 550 L300 550 M330 480 L332 486",
+   "code": "E06C"
+  },
+  {
+   "name": "done",
+   "group": "word",
+   "width": 416,
+   "path": "M60 644 L260 424 C260 424 239 393 214 397 C197 400 185 412 183 429 C180 450 206 483 206 483 L356 483",
+   "code": "E06D"
+  },
+  {
+   "name": "it is",
+   "group": "word",
+   "width": 364,
+   "path": "M60 558 L304 558 M234 440 L70 692 M164 560 L240 676",
+   "code": "E06E"
+  },
+  {
+   "name": "was",
+   "group": "word",
+   "width": 360,
+   "path": "M60 590 C70 680 120 690 160 630 L240 470 L300 660",
+   "code": "E06F"
+  },
+  {
+   "name": "what",
+   "group": "word",
+   "width": 650,
+   "path": "M60 590 C70 680 120 690 160 630 L240 470 L300 660 M390 700 L590 480",
+   "code": "E070"
+  },
+  {
+   "name": "him",
+   "group": "word",
+   "width": 400,
+   "path": "M60 500 L110 600 L340 570",
+   "code": "E071"
+  },
+  {
+   "name": "her",
+   "group": "word",
+   "width": 215,
+   "path": "M60 344 C60 344 116 363 119 397 C121 427 82 452 66 460 C63 462 155 461 155 461 M155 461 C155 461 99 480 96 515 C93 552 155 581 155 581",
+   "code": "E072"
+  },
+  {
+   "name": "is to",
+   "group": "word",
+   "width": 360,
+   "path": "M60 540 L140 680 L300 480",
+   "code": "E073"
+  },
+  {
+   "name": "abbrev.",
+   "group": "word",
+   "width": 847,
+   "path": "M60 660 L150 470 L240 660 M360 250 C320 430 300 560 320 640 C354 733 476 657 501 574 C504 565 437 590 430 563 C425 544 567 558 567 552 M627 350 C787 450 787 600 627 730",
+   "code": "E074"
+  },
+  {
+   "name": "with",
+   "group": "word",
+   "width": 320,
+   "path": "M60 603 L260 383 M200 533 L260 383 M121 334 C91 334 71 354 71 384 C71 414 91 434 121 434 C151 434 171 414 171 384 C171 354 151 334 121 334 Z",
+   "code": "E075"
+  },
+  {
+   "name": "without",
+   "group": "word",
+   "width": 736,
+   "path": "M60 700 L260 480 M200 630 L260 480 M485 420 C410 420 350 480 350 555 C350 630 410 690 485 690 C561 690 620 630 620 555 C620 480 561 420 485 420 Z M407 449 C407 449 456 498 493 509 C537 523 554 518 594 503 C633 488 676 431 676 431",
+   "code": "E076"
+  },
+  {
+   "name": "correct",
+   "group": "word",
+   "width": 520,
+   "path": "M60 590 L130 680 C210 560 320 480 460 440",
+   "code": "E077"
+  },
+  {
+   "name": "between",
+   "group": "word",
+   "width": 810,
+   "path": "M120 250 C80 430 60 560 80 640 C120 750 260 690 250 580 C240 480 120 500 80 610 M320 700 L520 480 M590 470 C580 620 610 690 660 680 C720 660 740 560 750 470",
+   "code": "E078"
+  },
+  {
+   "name": "info",
+   "group": "word",
+   "width": 460,
+   "path": "M60 550 L180 550 M240 350 C400 450 400 600 240 730",
+   "code": "E079"
+  },
+  {
+   "name": "versus",
+   "group": "word",
+   "width": 460,
+   "path": "M60 350 C220 450 220 600 60 730 M220 500 L400 640",
+   "code": "E07A"
+  },
+  {
+   "name": "play/place",
+   "group": "word",
+   "width": 320,
+   "path": "M110 420 L60 800 M85 610 L260 610",
+   "code": "E07B"
+  },
+  {
+   "name": "another",
+   "group": "word",
+   "width": 488,
+   "path": "M60 469 L180 469 M82 689 L282 469 M428 473 L325 552 L282 469",
+   "code": "E07C"
+  },
+  {
+   "name": "again",
+   "group": "word",
+   "width": 760,
+   "path": "M60 660 L150 470 L240 660 M520 440 C420 370 300 440 300 560 C300 690 430 730 520 650 M580 550 L700 550",
+   "code": "E07D"
+  },
+  {
+   "name": "against",
+   "group": "word",
+   "width": 1060,
+   "path": "M60 660 L150 470 L240 660 M520 440 C420 370 300 440 300 560 C300 690 430 730 520 650 M580 550 L700 550 M760 540 L840 680 L1000 480",
+   "code": "E07E"
+  },
+  {
+   "name": "of course",
+   "group": "word",
+   "width": 1030,
+   "path": "M60 350 C220 450 220 600 60 730 M480 420 L280 550 L480 680 M550 660 C540 480 620 420 730 440 M790 500 L970 640",
+   "code": "E07F"
+  },
+  {
+   "name": "forward",
+   "group": "word",
+   "width": 700,
+   "path": "M100 500 C130 550 120 600 60 660 M200 660 C190 480 270 420 380 440 M440 700 L640 480 C640 480 619 449 594 453 C577 456 565 468 563 485 C560 506 583 539 583 539",
+   "code": "E080"
+  },
+  {
+   "name": "outscale",
+   "group": "word",
+   "width": 1096,
+   "path": "M195 420 C120 420 60 480 60 555 C60 630 120 690 195 690 C271 690 330 630 330 555 C330 480 271 420 195 420 Z M117 449 C117 449 166 498 203 509 C247 523 264 518 304 503 C343 488 386 431 386 431 M446 700 L646 480 M706 420 L776 560 L706 580 L756 690 M836 420 L836 680 L1036 680",
+   "code": "E081"
+  },
+  {
+   "name": "minute",
+   "group": "word",
+   "width": 406,
+   "path": "M60 520 L340 520 M218 580 L346 580",
+   "code": "E082"
+  },
+  {
+   "name": "hour",
+   "group": "word",
+   "width": 405,
+   "path": "M77 275 C77 275 95 302 92 319 C89 337 60 359 60 359 M165 660 C155 480 235 420 345 440",
+   "code": "E083"
+  },
+  {
+   "name": "day",
+   "group": "word",
+   "width": 340,
+   "path": "M170 329 C100 329 60 389 60 459 C60 539 100 599 170 599 C240 599 280 539 280 459 C280 389 240 329 170 329 Z M60 459 L280 459",
+   "code": "E084"
+  },
+  {
+   "name": "month",
+   "group": "word",
+   "width": 370,
+   "path": "M60 520 L180 520 M60 590 L160 590 M190 690 L260 540 L310 570",
+   "code": "E085"
+  },
+  {
+   "name": "year",
+   "group": "word",
+   "width": 400,
+   "path": "M60 500 L62 506 M60 610 L62 616 M160 660 C150 480 230 420 340 440",
+   "code": "E086"
+  },
+  {
+   "name": "would be",
+   "group": "word",
+   "width": 810,
+   "path": "M70 470 C60 620 90 690 140 680 C200 660 220 560 230 470 M290 700 L490 480 C490 480 469 449 444 453 C427 456 415 468 413 485 C410 506 433 539 433 539 M610 250 C570 430 550 560 570 640 C610 750 750 690 740 580 C730 480 610 500 570 610",
+   "code": "E087"
+  },
+  {
+   "name": "would",
+   "group": "word",
+   "width": 550,
+   "path": "M70 470 C60 620 90 690 140 680 C200 660 220 560 230 470 M290 700 L490 480 C490 480 469 449 444 453 C427 456 415 468 413 485 C410 506 433 539 433 539",
+   "code": "E088"
+  },
+  {
+   "name": "wouldn't",
+   "group": "word",
+   "width": 810,
+   "path": "M70 470 C60 620 90 690 140 680 C200 660 220 560 230 470 M290 700 L490 480 C490 480 469 449 444 453 C427 456 415 468 413 485 C410 506 433 539 433 539 M550 690 L670 690 L750 580",
+   "code": "E089"
+  },
+  {
+   "name": "has",
+   "group": "word",
+   "path": "M181 577 C163 547 140 537 120 537 C85 539 60 577 60 617 C60 662 93 687 120 690 C161 690 161 615 181 577 C201 617 233 655 264 677",
+   "width": 324,
+   "code": "E08A"
+  },
+  {
+   "name": "the",
+   "group": "word",
+   "width": 320,
+   "path": "M60 700 L260 480 M200 630 L260 480",
+   "code": "E08B"
+  },
+  {
+   "name": "to",
+   "group": "word",
+   "width": 320,
+   "path": "M60 700 L260 480",
+   "code": "E08C"
+  },
+  {
+   "name": "of",
+   "group": "word",
+   "width": 280,
+   "path": "M60 350 C220 450 220 600 60 730",
+   "code": "E08D"
+  },
+  {
+   "name": "and",
+   "group": "word",
+   "width": 448,
+   "path": "M190 680 L388 458 C388 458 367 427 342 431 C325 434 313 446 311 463 C308 484 331 517 331 517 M60 680 L190 680",
+   "code": "E08E"
+  },
+  {
+   "name": "you",
+   "group": "word",
+   "width": 382,
+   "path": "M60 500 L62 506 M162 470 C152 620 182 690 232 680 C292 660 312 560 322 470",
+   "code": "E08F"
+  },
+  {
+   "name": "that",
+   "group": "word",
+   "width": 750,
+   "path": "M60 700 L260 480 M200 630 L260 480 M350 600 C390 470 470 470 520 560 C570 650 650 650 690 520",
+   "code": "E091"
+  },
+  {
+   "name": "think",
+   "group": "word",
+   "width": 610,
+   "path": "M60 700 L260 480 M200 630 L260 480 M550 420 L350 550 L550 680",
+   "code": "E092"
+  },
+  {
+   "name": "thing",
+   "group": "word",
+   "width": 430,
+   "path": "M60 680 L140 480 L370 480 C303 500 224 540 219 600 C213 660 300 680 370 660",
+   "code": "E093"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1444" height="1444" viewBox="0 0 1444 1444" font-family="Helvetica">
+<rect width="1444" height="1444" fill="white"/>
+<text x="30" y="40" font-size="30" fill="black" font-weight="bold">6. Drop blends that cost more than their parts</text>
+<text x="250" y="80" font-size="20" fill="#888" font-weight="normal">now</text>
+<text x="560" y="80" font-size="20" fill="#888" font-weight="normal">proposed</text>
+<text x="30" y="114" font-size="22" fill="#05a" font-weight="bold">6a   drop sl</text>
+<line x1="240" x2="1080" y1="278" y2="278" stroke="#9bd"/>
+<text x="30" y="224" font-size="24" fill="#333" font-weight="normal">sl</text>
+<path d="M130 450 C90 540 60 630 100 670 C170 640 310 530 260 500 C210 480 130 590 100 670 C170 700 270 690 360 695" transform="translate(250 124) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 500 L240 640 M350 420 L350 680 L550 680" transform="translate(560 124) scale(0.22)" fill="none" stroke="#060" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860" y="224" font-size="18" fill="#666" font-weight="normal">dropped, write s, l</text>
+<text x="30" y="328" font-size="22" fill="#05a" font-weight="bold">6b   drop fr</text>
+<line x1="240" x2="1080" y1="492" y2="492" stroke="#9bd"/>
+<text x="30" y="438" font-size="24" fill="#333" font-weight="normal">fr</text>
+<path d="M60 480 C140 480 210 580 200 650 C190 720 80 720 90 640 C100 570 190 520 280 440" transform="translate(250 338) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100 500 C130 550 120 600 60 660 M250 660 C240 480 320 420 430 440" transform="translate(560 338) scale(0.22)" fill="none" stroke="#060" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860" y="438" font-size="18" fill="#666" font-weight="normal">dropped, write f, r</text>
+<text x="30" y="542" font-size="22" fill="#05a" font-weight="bold">6c   drop ntr</text>
+<line x1="240" x2="1080" y1="706" y2="706" stroke="#9bd"/>
+<text x="30" y="652" font-size="24" fill="#333" font-weight="normal">ntr</text>
+<path d="M60 680 L190 680 C310 660 432 542 402 472 C372 422 292 492 282 582 C272 682 362 702 422 652" transform="translate(250 552) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 550 L180 550 M290 700 L490 480 M610 660 C600 480 680 420 790 440" transform="translate(560 552) scale(0.22)" fill="none" stroke="#060" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860" y="652" font-size="18" fill="#666" font-weight="normal">dropped, write n, t, r</text>
+<text x="30" y="756" font-size="22" fill="#05a" font-weight="bold">6d   drop tr (time it first)</text>
+<line x1="240" x2="1080" y1="920" y2="920" stroke="#9bd"/>
+<text x="30" y="866" font-size="24" fill="#333" font-weight="normal">tr</text>
+<path d="M60 680 C180 660 300 550 270 480 C240 430 160 500 150 590 C140 690 230 710 290 660" transform="translate(250 766) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 700 L260 480 M380 660 C370 480 450 420 560 440" transform="translate(560 766) scale(0.22)" fill="none" stroke="#060" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860" y="866" font-size="18" fill="#666" font-weight="normal">dropped, write t, r</text>
+<text x="30" y="970" font-size="22" fill="#05a" font-weight="bold">6e   drop rt (time it first)</text>
+<line x1="240" x2="1080" y1="1134" y2="1134" stroke="#9bd"/>
+<text x="30" y="1080" font-size="24" fill="#333" font-weight="normal">rt</text>
+<path d="M60 688 L190 500 C240 430 317 529 277 599 C247 659 112 702 62 687" transform="translate(250 980) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M70 660 C60 480 140 420 250 440 M360 700 L560 480" transform="translate(560 980) scale(0.22)" fill="none" stroke="#060" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860" y="1080" font-size="18" fill="#666" font-weight="normal">dropped, write r, t</text>
+<text x="30" y="1184" font-size="22" fill="#05a" font-weight="bold">6f   drop nk</text>
+<line x1="240" x2="1080" y1="1348" y2="1348" stroke="#9bd"/>
+<text x="30" y="1294" font-size="24" fill="#333" font-weight="normal">nk</text>
+<path d="M60 500 L260 500 L60 660 L280 660" transform="translate(250 1194) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 550 L180 550 M490 420 L290 550 L490 680" transform="translate(560 1194) scale(0.22)" fill="none" stroke="#060" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860" y="1294" font-size="18" fill="#666" font-weight="normal">dropped, write n, k</text>
+</svg>

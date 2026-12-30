@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4414" height="4414" viewBox="0 0 4414 4414" font-family="Helvetica">
+<rect width="4414" height="4414" fill="white"/>
+<text x="30" y="40" font-size="30" fill="black" font-weight="bold">1. Separate signs that are easy to misread</text>
+<text x="250" y="80" font-size="20" fill="#888" font-weight="normal">now</text>
+<text x="560" y="80" font-size="20" fill="#888" font-weight="normal">proposed</text>
+<text x="30" y="114" font-size="22" fill="#05a" font-weight="bold">1a   what = wʌ + t ('was' stays as wʌ)</text>
+<line x1="240" x2="1080" y1="278" y2="278" stroke="#9bd"/>
+<text x="30" y="224" font-size="24" fill="#333" font-weight="normal">what</text>
+<path d="M60 539 C70 629 120 639 160 579 L240 419 L300 609" transform="translate(250 124) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 590 C70 680 120 690 160 630 L240 470 L300 660 M390 700 L590 480" transform="translate(560 124) scale(0.22)" fill="none" stroke="#b00" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860" y="224" font-size="18" fill="#666" font-weight="normal">wʌ then t</text>
+<text x="30" y="328" font-size="22" fill="#05a" font-weight="bold">1b   he/she did: write the pronoun's consonant first</text>
+<line x1="240" x2="1080" y1="492" y2="492" stroke="#9bd"/>
+<text x="30" y="438" font-size="24" fill="#333" font-weight="normal">he did</text>
+<path d="M60 690 L160 460 M200 690 L300 460 M90 575 L280 575 M160 600 L170 660" transform="translate(250 338) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M77 275 C77 275 95 302 92 319 C89 337 60 359 60 359 M155 690 L255 460 M295 690 L395 460 M185 575 L375 575" transform="translate(560 338) scale(0.22)" fill="none" stroke="#b00" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860" y="438" font-size="18" fill="#666" font-weight="normal">h + did</text>
+<line x1="240" x2="1080" y1="682" y2="682" stroke="#9bd"/>
+<text x="30" y="628" font-size="24" fill="#333" font-weight="normal">she did</text>
+<path d="M60 690 L160 460 M200 690 L300 460 M90 575 L280 575 M130 590 L180 660" transform="translate(250 528) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 380 L170 690 L190 560 M250 690 L350 460 M390 690 L490 460 M280 575 L470 575" transform="translate(560 528) scale(0.22)" fill="none" stroke="#b00" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860" y="628" font-size="18" fill="#666" font-weight="normal">sh + did</text>
+<line x1="240" x2="1080" y1="872" y2="872" stroke="#9bd"/>
+<text x="30" y="818" font-size="24" fill="#333" font-weight="normal">he didn't</text>
+<path d="M60 690 L160 460 M200 690 L300 460 M90 575 L280 575 M160 600 L170 660 M80 730 L320 730 L410 610" transform="translate(250 718) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M77 275 C77 275 95 302 92 319 C89 337 60 359 60 359 M155 690 L255 460 M295 690 L395 460 M185 575 L375 575 M175 730 L415 730 L505 610" transform="translate(560 718) scale(0.22)" fill="none" stroke="#b00" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860" y="818" font-size="18" fill="#666" font-weight="normal">h + didn't</text>
+<line x1="240" x2="1080" y1="1062" y2="1062" stroke="#9bd"/>
+<text x="30" y="1008" font-size="24" fill="#333" font-weight="normal">she didn't</text>
+<path d="M60 690 L160 460 M200 690 L300 460 M90 575 L280 575 M130 590 L180 660 M80 730 L320 730 L410 610" transform="translate(250 908) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 380 L170 690 L190 560 M250 690 L350 460 M390 690 L490 460 M280 575 L470 575 M270 730 L510 730 L600 610" transform="translate(560 908) scale(0.22)" fill="none" stroke="#b00" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860" y="1008" font-size="18" fill="#666" font-weight="normal">sh + didn't</text>
+<text x="30" y="1112" font-size="22" fill="#05a" font-weight="bold">1b-alt   instead: drop all four and write the pronoun, then did</text>
+<line x1="240" x2="1080" y1="1276" y2="1276" stroke="#9bd"/>
+<text x="30" y="1222" font-size="24" fill="#333" font-weight="normal">he did</text>
+<path d="M60 690 L160 460 M200 690 L300 460 M90 575 L280 575 M160 600 L170 660" transform="translate(250 1122) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M77 275 C77 275 95 302 92 319 C89 337 60 359 60 359 M155 500 L157 506 M217 690 L317 460 M357 690 L457 460 M247 575 L437 575" transform="translate(560 1122) scale(0.22)" fill="none" stroke="#060" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860" y="1222" font-size="18" fill="#666" font-weight="normal">dropped, write h, iː, did</text>
+<line x1="240" x2="1080" y1="1466" y2="1466" stroke="#9bd"/>
+<text x="30" y="1412" font-size="24" fill="#333" font-weight="normal">she did</text>
+<path d="M60 690 L160 460 M200 690 L300 460 M90 575 L280 575 M130 590 L180 660" transform="translate(250 1312) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 380 L170 690 L190 560 M250 500 L252 506 M312 690 L412 460 M452 690 L552 460 M342 575 L532 575" transform="translate(560 1312) scale(0.22)" fill="none" stroke="#060" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860" y="1412" font-size="18" fill="#666" font-weight="normal">dropped, write sh, iː, did</text>
+<line x1="240" x2="1080" y1="1656" y2="1656" stroke="#9bd"/>
+<text x="30" y="1602" font-size="24" fill="#333" font-weight="normal">he didn't</text>
+<path d="M60 690 L160 460 M200 690 L300 460 M90 575 L280 575 M160 600 L170 660 M80 730 L320 730 L410 610" transform="translate(250 1502) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M77 275 C77 275 95 302 92 319 C89 337 60 359 60 359 M155 500 L157 506 M217 690 L317 460 M357 690 L457 460 M247 575 L437 575 M237 730 L477 730 L567 610" transform="translate(560 1502) scale(0.22)" fill="none" stroke="#060" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860" y="1602" font-size="18" fill="#666" font-weight="normal">dropped, write h, iː, didn't</text>
+<line x1="240" x2="1080" y1="1846" y2="1846" stroke="#9bd"/>
+<text x="30" y="1792" font-size="24" fill="#333" font-weight="normal">she didn't</text>
+<path d="M60 690 L160 460 M200 690 L300 460 M90 575 L280 575 M130 590 L180 660 M80 730 L320 730 L410 610" transform="translate(250 1692) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 380 L170 690 L190 560 M250 500 L252 506 M312 690 L412 460 M452 690 L552 460 M342 575 L532 575 M332 730 L572 730 L662 610" transform="translate(560 1692) scale(0.22)" fill="none" stroke="#060" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860" y="1792" font-size="18" fill="#666" font-weight="normal">dropped, write sh, iː, didn't</text>
+<text x="30" y="1896" font-size="22" fill="#05a" font-weight="bold">1c   drop ks and kt (write the parts); 'can' stays k + dot</text>
+<line x1="240" x2="1080" y1="2060" y2="2060" stroke="#9bd"/>
+<text x="30" y="2006" font-size="24" fill="#333" font-weight="normal">ks</text>
+<path d="M260 440 L60 560 L260 680 M100 452 L260 548" transform="translate(250 1906) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M260 420 L60 550 L260 680 M370 500 L550 640" transform="translate(560 1906) scale(0.22)" fill="none" stroke="#060" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860" y="2006" font-size="18" fill="#666" font-weight="normal">dropped, write k, s</text>
+<line x1="240" x2="1080" y1="2250" y2="2250" stroke="#9bd"/>
+<text x="30" y="2196" font-size="24" fill="#333" font-weight="normal">kt</text>
+<path d="M260 440 L60 560 L260 680 M100 668 L260 572" transform="translate(250 2096) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M260 420 L60 550 L260 680 M370 700 L570 480" transform="translate(560 2096) scale(0.22)" fill="none" stroke="#060" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860" y="2196" font-size="18" fill="#666" font-weight="normal">dropped, write k, t</text>
+<text x="30" y="2300" font-size="22" fill="#05a" font-weight="bold">1d   æ becomes a wave; hour = h + r (g stays)</text>
+<line x1="240" x2="1080" y1="2464" y2="2464" stroke="#9bd"/>
+<text x="30" y="2410" font-size="24" fill="#333" font-weight="normal">ae</text>
+<path d="M170 420 C100 420 60 480 60 550 C60 630 100 690 170 690 C240 690 280 630 280 550 C280 480 240 420 170 420 Z" transform="translate(250 2310) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 600 C100 470 180 470 230 560 C280 650 360 650 400 520" transform="translate(560 2310) scale(0.22)" fill="none" stroke="#b00" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860" y="2410" font-size="18" fill="#666" font-weight="normal">deep wave, not a flat m</text>
+<line x1="240" x2="1080" y1="2654" y2="2654" stroke="#9bd"/>
+<text x="30" y="2600" font-size="24" fill="#333" font-weight="normal">hour</text>
+<path d="M170 420 C100 420 60 480 60 550 C60 630 100 690 170 690 C240 690 280 630 280 550 C280 480 240 420 170 420 Z" transform="translate(250 2500) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M77 275 C77 275 95 302 92 319 C89 337 60 359 60 359 M165 660 C155 480 235 420 345 440" transform="translate(560 2500) scale(0.22)" fill="none" stroke="#b00" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860" y="2600" font-size="18" fill="#666" font-weight="normal">h + r</text>
+<text x="30" y="2704" font-size="22" fill="#05a" font-weight="bold">1d-alt   instead: keep æ, give g a bar; hour = h + r</text>
+<line x1="240" x2="1080" y1="2868" y2="2868" stroke="#9bd"/>
+<text x="30" y="2814" font-size="24" fill="#333" font-weight="normal">g</text>
+<path d="M280 440 C180 370 60 440 60 560 C60 690 190 730 280 650" transform="translate(250 2714) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M280 440 C180 370 60 440 60 560 C60 690 190 730 280 650 L280 560 L180 560" transform="translate(560 2714) scale(0.22)" fill="none" stroke="#b00" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860" y="2814" font-size="18" fill="#666" font-weight="normal">like a capital G</text>
+<line x1="240" x2="1080" y1="3058" y2="3058" stroke="#9bd"/>
+<text x="30" y="3004" font-size="24" fill="#333" font-weight="normal">hour</text>
+<path d="M170 420 C100 420 60 480 60 550 C60 630 100 690 170 690 C240 690 280 630 280 550 C280 480 240 420 170 420 Z" transform="translate(250 2904) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M77 275 C77 275 95 302 92 319 C89 337 60 359 60 359 M165 660 C155 480 235 420 345 440" transform="translate(560 2904) scale(0.22)" fill="none" stroke="#b00" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860" y="3004" font-size="18" fill="#666" font-weight="normal">h + r</text>
+<text x="30" y="3108" font-size="22" fill="#05a" font-weight="bold">1e   drop -ade (write eɪ, d)</text>
+<line x1="240" x2="1080" y1="3272" y2="3272" stroke="#9bd"/>
+<text x="30" y="3218" font-size="24" fill="#333" font-weight="normal">-ade</text>
+<path d="M310 450 C260 600 190 690 130 680 C60 670 60 550 140 540 C220 540 240 660 320 690" transform="translate(250 3118) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M170 420 C100 420 60 480 60 550 C60 630 100 690 170 690 C240 690 280 630 280 550 C280 480 240 420 170 420 Z M60 550 L280 550 M390 700 L590 480 C590 480 569 449 544 453 C527 456 515 468 513 485 C510 506 533 539 533 539" transform="translate(560 3118) scale(0.22)" fill="none" stroke="#060" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860" y="3218" font-size="18" fill="#666" font-weight="normal">dropped, write eɪ, d</text>
+<text x="30" y="3322" font-size="22" fill="#05a" font-weight="bold">1f   has to = has + the bar from have to (your redraw may already be enough)</text>
+<line x1="240" x2="1080" y1="3486" y2="3486" stroke="#9bd"/>
+<text x="30" y="3432" font-size="24" fill="#333" font-weight="normal">has to</text>
+<path d="M178 542 C161 512 140 502 118 502 C85 504 60 542 60 579 C60 625 93 650 123 650 C163 650 161 579 178 542 C206 579 233 625 269 645 L367 542" transform="translate(250 3332) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M181 577 C163 547 140 537 120 537 C85 539 60 577 60 617 C60 662 93 687 120 690 C161 690 161 615 181 577 C201 617 233 655 264 677 M110 590 L290 480" transform="translate(560 3332) scale(0.22)" fill="none" stroke="#b00" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860" y="3432" font-size="18" fill="#666" font-weight="normal">bar as in have to</text>
+<text x="30" y="3536" font-size="22" fill="#05a" font-weight="bold">1g   hasn't = has + the tail from haven't</text>
+<line x1="240" x2="1080" y1="3700" y2="3700" stroke="#9bd"/>
+<text x="30" y="3646" font-size="24" fill="#333" font-weight="normal">hasn't</text>
+<path d="M310 450 C260 600 190 690 130 680 C60 670 60 550 140 540 C220 540 240 660 320 690 M370 660 L450 470" transform="translate(250 3546) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M181 577 C163 547 140 537 120 537 C85 539 60 577 60 617 C60 662 93 687 120 690 C161 690 161 615 181 577 C201 617 233 655 264 677 M60 730 L270 730 L362 515" transform="translate(560 3546) scale(0.22)" fill="none" stroke="#b00" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860" y="3646" font-size="18" fill="#666" font-weight="normal">tail as in haven't</text>
+<text x="30" y="3750" font-size="22" fill="#05a" font-weight="bold">1h   -ence = ns; -ness = n then s</text>
+<line x1="240" x2="1080" y1="3914" y2="3914" stroke="#9bd"/>
+<text x="30" y="3860" font-size="24" fill="#333" font-weight="normal">-ence</text>
+<path d="M60 500 L220 500 L290 640" transform="translate(250 3760) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 500 L240 500 L310 660" transform="translate(560 3760) scale(0.22)" fill="none" stroke="#060" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860" y="3860" font-size="18" fill="#666" font-weight="normal">dropped, write ns (same sounds)</text>
+<line x1="240" x2="1080" y1="4104" y2="4104" stroke="#9bd"/>
+<text x="30" y="4050" font-size="24" fill="#333" font-weight="normal">-ness</text>
+<path d="M60 500 L260 500 L390 650" transform="translate(250 3950) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 550 L180 550 M290 500 L470 640" transform="translate(560 3950) scale(0.22)" fill="none" stroke="#060" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860" y="4050" font-size="18" fill="#666" font-weight="normal">dropped, write n, s</text>
+<text x="30" y="4154" font-size="22" fill="#05a" font-weight="bold">1i   extra, not in the review: -iat/-iot also looks like ns</text>
+<line x1="240" x2="1080" y1="4318" y2="4318" stroke="#9bd"/>
+<text x="30" y="4264" font-size="24" fill="#333" font-weight="normal">-iat/-iot</text>
+<path d="M60 500 L270 500 L220 670" transform="translate(250 4164) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 500 L62 506 M172 700 L372 480" transform="translate(560 4164) scale(0.22)" fill="none" stroke="#060" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="860" y="4264" font-size="18" fill="#666" font-weight="normal">dropped, write iː, t</text>
+</svg>
