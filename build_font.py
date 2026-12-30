@@ -62,12 +62,21 @@ def polygon(pen, points):
     pen.closePath()
 
 
+def thin(points, step=6):
+    """Drop points closer together than STEP: their tiny segments leave hairlines."""
+    kept = points[:1]
+    for point in points[1:-1]:
+        if math.dist(point, kept[-1]) >= step and math.dist(point, points[-1]) >= step:
+            kept.append(point)
+    return kept + points[1:][-1:]
+
+
 def draw_glyph(d, weight):
     """Outline a path as round-ended pen strokes of the given weight."""
     pen = TTGlyphPen(None)
     radius = weight / 2
     for line in strokes(d):
-        pts = [(x * SCALE, (BASELINE - y) * SCALE) for x, y in line]
+        pts = thin([(round(x * SCALE), round((BASELINE - y) * SCALE)) for x, y in line])
         for x, y in pts:
             polygon(pen, [
                 (x + radius * math.cos(k * math.pi / 8), y + radius * math.sin(k * math.pi / 8))

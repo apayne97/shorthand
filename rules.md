@@ -36,9 +36,11 @@
 - she: sh
 - can: k
 - will: l (also in he will, she will)
-- would: d
-- would be: d b
+- would: uː d
+- would be: uː d b
 - again: ʌ g
 - against: g st
 - between: b t
 - of course: v k
+- do: d
+- won't: l then the n't sign (also in he won't, she won't)
