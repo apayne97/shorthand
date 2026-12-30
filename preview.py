@@ -11,6 +11,13 @@ COLUMNS = 6
 CELL_W, CELL_H = 260, 250
 
 
+def label(item):
+    """The heading of a symbol's cell on the sheet."""
+    if "example" in item:
+        return f'{item["sound"]}  {item["example"]}'
+    return item["name"]
+
+
 @click.command()
 @click.argument("symbols", default=str(HERE / "symbols.json"), type=click.Path(exists=True))
 @click.option("--output", "-o", default=str(HERE / "preview.svg"), type=click.Path())
@@ -29,14 +36,11 @@ def main(symbols, output):
     for i, item in enumerate(items):
         x = (i % COLUMNS) * CELL_W
         y = (i // COLUMNS) * CELL_H
-        label = item["name"]
-        if "example" in item:
-            label = f'{item["sound"]}  {item["example"]}'
         scale = 0.22
         left = x + (CELL_W - item["width"] * scale) / 2
         out += [
             f'<rect x="{x}" y="{y}" width="{CELL_W}" height="{CELL_H}" fill="none" stroke="#ddd"/>',
-            f'<text x="{x + 14}" y="{y + 32}" font-size="24" fill="#555">{label}</text>',
+            f'<text x="{x + 14}" y="{y + 32}" font-size="24" fill="#555">{label(item)}</text>',
             f'<line x1="{x + 20}" x2="{x + CELL_W - 20}" y1="{y + 40 + 700 * scale}" '
             f'y2="{y + 40 + 700 * scale}" stroke="#9bd"/>',
             f'<path d="{item["path"]}" transform="translate({left} {y + 40}) scale({scale})" '

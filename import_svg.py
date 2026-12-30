@@ -13,7 +13,7 @@ from pathlib import Path
 
 import click
 
-from preview import CELL_H, CELL_W, COLUMNS
+from preview import CELL_H, CELL_W, COLUMNS, label
 
 HERE = Path(__file__).parent
 SCALE = 0.22
@@ -97,6 +97,31 @@ def format_path(commands):
     )
 
 
+def check_labels(root, items):
+    """Stop unless the sheet's cell headings match the symbols, cell for cell.
+
+    Shapes are matched to symbols by position, so a sheet drawn before symbols
+    were added, removed or reordered would write shapes onto the wrong ones.
+    """
+    found = {}
+    for element in root.iter("{http://www.w3.org/2000/svg}text"):
+        sx, sy, tx, ty = parse_transform(element.get("transform"))
+        x = float(element.get("x", 0)) * sx + tx
+        y = float(element.get("y", 0)) * sy + ty
+        index = int(y // CELL_H) * COLUMNS + int(x // CELL_W)
+        found[index] = " ".join("".join(element.itertext()).split())
+    expected = {i: " ".join(label(item).split()) for i, item in enumerate(items)}
+    wrong = sorted(i for i in expected.keys() | found.keys() if expected.get(i) != found.get(i))
+    if wrong:
+        first = wrong[0]
+        raise click.ClickException(
+            f"the edited sheet does not match the symbols ({len(wrong)} cells differ; "
+            f"cell {first + 1} is {found.get(first)!r} on the sheet, "
+            f"{expected.get(first)!r} in the symbols). Nothing was changed. "
+            "Run preview.py, copy preview.svg to preview_alex_edit.svg and redo the edits there."
+        )
+
+
 @click.command()
 @click.argument("edited", default=str(HERE / "preview_alex_edit.svg"), type=click.Path(exists=True))
 @click.option("--symbols", default=str(HERE / "symbols.json"), type=click.Path(exists=True))
@@ -104,8 +129,10 @@ def main(edited, symbols):
     """Update symbols.json from the EDITED sheet."""
     data = json.loads(Path(symbols).read_text())
     items = data["symbols"]
+    root = ET.parse(edited).getroot()
+    check_labels(root, items)
     cells = defaultdict(list)
-    for element in ET.parse(edited).getroot().iter("{http://www.w3.org/2000/svg}path"):
+    for element in root.iter("{http://www.w3.org/2000/svg}path"):
         sx, sy, tx, ty = parse_transform(element.get("transform"))
         commands = [
             (c, [(x * sx + tx, y * sy + ty) for x, y in points])
