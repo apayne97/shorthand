@@ -24,6 +24,7 @@
 ## Brief forms
 - the: th
 - to: t
+- tomorrow: t m r
 - of: v
 - and: my & (the ɛ shape with a vertical line through it)
 - you: uː
@@ -55,4 +56,5 @@
 - doesn't: use the don't sign
 - it's, its: ɪ then ts
 - isn't: s then the n't sign
+- aren't: r then the n't sign
 - can't: k then the n't sign

@@ -195,7 +195,7 @@
 <rect x="0" y="2000" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="14" y="2032" font-size="24" fill="#555">ɹt  art</text>
 <line x1="20" x2="240" y1="2194.0" y2="2194.0" stroke="#9bd"/>
-<path d="M60 688 L190 500 C240 430 317 529 277 599 C247 659 112 702 62 687" transform="translate(88.53 2040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 688 L248 558 C318 508 219 431 149 471 C89 501 46 636 61 686" transform="translate(93.59 2040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="260" y="2000" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="274" y="2032" font-size="24" fill="#555">bɹ  brown</text>
 <line x1="280" x2="500" y1="2194.0" y2="2194.0" stroke="#9bd"/>
@@ -271,7 +271,7 @@
 <rect x="260" y="2750" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="274" y="2782" font-size="24" fill="#555">-ment</text>
 <line x1="280" x2="500" y1="2944.0" y2="2944.0" stroke="#9bd"/>
-<path d="M60 415 L384 415 C384 415 348 348 317 349 C266 351 273 473 273 473" transform="translate(341.15999999999997 2790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 520 L340 520 M250 580 L370 580 L490 440" transform="translate(329.5 2790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="520" y="2750" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="534" y="2782" font-size="24" fill="#555">-ive</text>
 <line x1="540" x2="760" y1="2944.0" y2="2944.0" stroke="#9bd"/>
