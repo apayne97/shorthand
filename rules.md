@@ -14,3 +14,31 @@
 - no: just the oʊ vowel.
 - it and in: spell out (ɪ then t, ɪ then n).
 - to: just t.
+
+## Brief forms
+- the: th
+- to: t
+- of: v
+- and: nd
+- you: iː uː
+- that: th t
+- think: th k
+- thing: th joined to ng
+- this: th s
+- there: th r
+- they: th iː
+- not: the n't sign
+- are: r
+- is: z
+- be: b
+- we: uː
+- he: h
+- she: sh
+- can: k
+- will: l (also in he will, she will)
+- would: d
+- would be: d b
+- again: ʌ g
+- against: g st
+- between: b t
+- of course: v k
