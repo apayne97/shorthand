@@ -20,18 +20,19 @@
 - to: t
 - of: v
 - and: nd
-- you: iː uː
+- you: uː
 - that: th t
 - think: th k
 - thing: th joined to ng
 - this: th s
 - there: th r
-- they: th iː
+- they: th eɪ
+- his: h s
 - not: the n't sign
 - are: r
 - is: z
 - be: b
-- we: uː
+- we: uː iː
 - he: h
 - she: sh
 - can: k
