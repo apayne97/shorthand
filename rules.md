@@ -10,7 +10,7 @@
 
 ## w and y
 - There are no separate signs: write w as the uː sign and y as the iː dot.
-- The wɪ and wʌ signs stay.
+- The wɪ, wʌ and waɪ (while) signs stay.
 
 ## Dropping I
 - A verb with no subject written is first person singular: leave out "I" (can't = I can't).
