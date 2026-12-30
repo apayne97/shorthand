@@ -62,7 +62,7 @@ def polygon(pen, points):
     pen.closePath()
 
 
-def thin(points, step=6):
+def thin(points, step=16):
     """Drop points closer together than STEP: their tiny segments leave hairlines."""
     kept = points[:1]
     for point in points[1:-1]:
