@@ -45,3 +45,7 @@ not what was approved. `symbols.backup-*.json` here is the file from before thes
 - has = the have sign; haven't and hasn't = have with a horizontal line on top, in one stroke (replaces the tail).
 - has to = the have to sign.
 - sp = p with a line through the stem (the old S was too close to sh).
+- sk = a z shape; skr = the same with the small r of gr.
+- z = th turned 90 degrees clockwise (replaces the z shape, which sk now uses).
+- ng (with -ning and thing) went back to its old shape: the backwards c looked like ch.
+- but = b with a short line through the upright.

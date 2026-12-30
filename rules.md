@@ -59,6 +59,10 @@
 - has: the have sign
 - has to: the have to sign
 - haven't, hasn't: the have sign with a horizontal line on top, joined in one stroke
+- any: n iː
+- anything: n iː then thing
+- thanks: th ks
+- but: the b sign with a short line through the upright
 - isn't: s then the n't sign
 - aren't: r then the n't sign
 - can't: k then the n't sign
