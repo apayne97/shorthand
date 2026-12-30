@@ -27,7 +27,7 @@
 - that: th t
 - think: th k
 - thing: th joined to ng
-- this: th s
+- this: an M whose middle point comes halfway down
 - there: th r
 - they: th eɪ
 - his: h s
