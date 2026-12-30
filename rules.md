@@ -19,7 +19,7 @@
 - the: th
 - to: t
 - of: v
-- and: nd
+- and: my & (the ɛ shape with a vertical line through it)
 - you: uː
 - that: th t
 - think: th k
@@ -46,3 +46,4 @@
 - do: d
 - won't: l then the n't sign (also in he won't, she won't)
 - he doesn't, she doesn't: h or sh then the don't sign
+- doesn't: use the don't sign
