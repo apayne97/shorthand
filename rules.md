@@ -5,6 +5,9 @@
 - Write every other vowel.
 - In names and unfamiliar words, write all vowels.
 
+## s and z
+- Write /z/ as s. Use z only when it tells two words apart (as in zoo and Sue).
+
 ## w and y
 - There are no separate signs: write w as the uː sign and y as the iː dot.
 - The wɪ and wʌ signs stay.
@@ -30,7 +33,7 @@
 - his: h s
 - not: the n't sign
 - are: r
-- is: z
+- is: s
 - be: b
 - we: uː iː
 - he: h
@@ -48,3 +51,4 @@
 - he doesn't, she doesn't: h or sh then the don't sign
 - doesn't: use the don't sign
 - it's, its: ɪ then ts
+- isn't: s then the n't sign
