@@ -44,3 +44,4 @@ not what was approved. `symbols.backup-*.json` here is the file from before thes
 - ks stays x and kt stays k.
 - has = the have sign; haven't and hasn't = have with a horizontal line on top, in one stroke (replaces the tail).
 - has to = the have to sign.
+- sp = p with a line through the stem (the old S was too close to sh).
