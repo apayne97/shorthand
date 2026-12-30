@@ -45,3 +45,4 @@
 - of course: v k
 - do: d
 - won't: l then the n't sign (also in he won't, she won't)
+- he doesn't, she doesn't: h or sh then the don't sign
