@@ -19,16 +19,17 @@
 - on: just the ɑː vowel.
 - no: just the oʊ vowel.
 - it and in: spell out (ɪ then t, ɪ then n).
-- to: just t.
+- to: t with a very small uː hanging from its top.
 
 ## Brief forms
 - the: th
-- to: t
+- to: the to sign (t with a very small uː)
+- at, about: @
 - tomorrow: t m r
 - of: v
 - and: my & (the ɛ shape with a vertical line through it)
 - you: uː
-- that: th t
+- that: a square-cornered arch (rs is the rounded one)
 - think: th k
 - thing: th joined to ng
 - this: an M whose middle point comes halfway down
@@ -55,6 +56,13 @@
 - he doesn't, she doesn't: h or sh then the don't sign
 - doesn't: use the don't sign
 - it's, its: ɪ then ts
+- has: the have sign
+- has to: the have to sign
+- haven't, hasn't: the have sign with a horizontal line on top, joined in one stroke
 - isn't: s then the n't sign
 - aren't: r then the n't sign
 - can't: k then the n't sign
+
+## Capitals and names
+- Write ^ to capitalize a word.
+- Underline the whole word or phrase for an acronym or a multi-word name.

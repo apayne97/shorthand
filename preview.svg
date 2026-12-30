@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="6500" height="6500" viewBox="0 0 6500 6500" font-family="Helvetica">
-<rect width="6500" height="6500" fill="white"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="6750" height="6750" viewBox="0 0 6750 6750" font-family="Helvetica">
+<rect width="6750" height="6750" fill="white"/>
 <rect x="0" y="0" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="14" y="32" font-size="24" fill="#555">k  kit</text>
 <line x1="20" x2="240" y1="194.0" y2="194.0" stroke="#9bd"/>
@@ -35,7 +35,7 @@
 <rect x="520" y="250" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="534" y="282" font-size="24" fill="#555">θ / ð  thin, this</text>
 <line x1="540" x2="760" y1="444.0" y2="444.0" stroke="#9bd"/>
-<path d="M60 700 L260 480 M200 630 L260 480" transform="translate(614.8 290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 700 L260 480 L200 630" transform="translate(614.8 290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="780" y="250" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="794" y="282" font-size="24" fill="#555">p  pet</text>
 <line x1="800" x2="1020" y1="444.0" y2="444.0" stroke="#9bd"/>
@@ -55,11 +55,11 @@
 <rect x="260" y="500" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="274" y="532" font-size="24" fill="#555">dʒ  jam</text>
 <line x1="280" x2="500" y1="694.0" y2="694.0" stroke="#9bd"/>
-<path d="M180 480 C200 620 170 730 60 760" transform="translate(361.4 540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M180 480 C200 650 215 880 130 885 L60 885" transform="translate(361.4 540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="520" y="500" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="534" y="532" font-size="24" fill="#555">s  sit</text>
 <line x1="540" x2="760" y1="694.0" y2="694.0" stroke="#9bd"/>
-<path d="M60 500 L240 640" transform="translate(617.0 540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 520 L220 696" transform="translate(619.2 540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="780" y="500" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="794" y="532" font-size="24" fill="#555">h  hat</text>
 <line x1="800" x2="1020" y1="694.0" y2="694.0" stroke="#9bd"/>
@@ -71,15 +71,15 @@
 <rect x="1300" y="500" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="1314" y="532" font-size="24" fill="#555">ʃ  ship</text>
 <line x1="1320" x2="1540" y1="694.0" y2="694.0" stroke="#9bd"/>
-<path d="M60 380 L170 690 L190 560" transform="translate(1401.4 540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M290 250 C230 220 195 280 185 380 L155 760 C145 880 110 910 50 885" transform="translate(1391.5 540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="0" y="750" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="14" y="782" font-size="24" fill="#555">ŋ  sing</text>
 <line x1="20" x2="240" y1="944.0" y2="944.0" stroke="#9bd"/>
-<path d="M60 530 L290 530 C223 545 154 557 149 611 C143 669 220 680 290 680" transform="translate(91.5 790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 440 C160 370 280 440 280 560 C280 690 150 730 60 650" transform="translate(92.6 790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="260" y="750" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="274" y="782" font-size="24" fill="#555">z  zoo</text>
 <line x1="280" x2="500" y1="944.0" y2="944.0" stroke="#9bd"/>
-<path d="M60 420 L320 680 M190 550 L60 680" transform="translate(348.2 790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M80 440 L300 440 L80 690 L310 690" transform="translate(349.3 790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="520" y="750" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="534" y="782" font-size="24" fill="#555">æ  pat</text>
 <line x1="540" x2="760" y1="944.0" y2="944.0" stroke="#9bd"/>
@@ -87,11 +87,11 @@
 <rect x="780" y="750" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="794" y="782" font-size="24" fill="#555">ɑː  father</text>
 <line x1="800" x2="1020" y1="944.0" y2="944.0" stroke="#9bd"/>
-<path d="M60 390 L260 390 M160 470 C121 470 90 501 90 540 C90 579 121 610 160 610 C199 610 230 579 230 540 C230 501 199 470 160 470 Z" transform="translate(874.8 790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M222 540 C205 510 180 500 150 500 C100 500 70 540 70 598 C70 660 100 695 140 695 C190 695 225 630 225 500 L225 655 C227 688 245 698 275 678" transform="translate(873.15 790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1040" y="750" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="1054" y="782" font-size="24" fill="#555">eɪ  face</text>
 <line x1="1060" x2="1280" y1="944.0" y2="944.0" stroke="#9bd"/>
-<path d="M170 420 C100 420 60 480 60 550 C60 630 100 690 170 690 C240 690 280 630 280 550 C280 480 240 420 170 420 Z M60 550 L280 550" transform="translate(1132.6 790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 550 L280 550 C280 470 240 420 170 420 C100 420 60 480 60 560 C60 640 100 700 180 700 C225 700 260 680 285 650" transform="translate(1132.05 790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1300" y="750" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="1314" y="782" font-size="24" fill="#555">ɪ  fit</text>
 <line x1="1320" x2="1540" y1="944.0" y2="944.0" stroke="#9bd"/>
@@ -107,7 +107,7 @@
 <rect x="520" y="1000" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="534" y="1032" font-size="24" fill="#555">oʊ  goat</text>
 <line x1="540" x2="760" y1="1194.0" y2="1194.0" stroke="#9bd"/>
-<path d="M160 470 C121 470 90 501 90 540 C90 579 121 610 160 610 C199 610 230 579 230 540 C230 501 199 470 160 470 Z M60 690 L260 690" transform="translate(614.8 1040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M170 480 C109 480 60 529 60 590 C60 651 109 700 170 700 C231 700 280 651 280 590 C280 529 231 480 170 480 Z" transform="translate(612.6 1040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="780" y="1000" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="794" y="1032" font-size="24" fill="#555">ʌ  cut</text>
 <line x1="800" x2="1020" y1="1194.0" y2="1194.0" stroke="#9bd"/>
@@ -139,11 +139,11 @@
 <rect x="1040" y="1250" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="1054" y="1282" font-size="24" fill="#555">ts  cats</text>
 <line x1="1060" x2="1280" y1="1444.0" y2="1444.0" stroke="#9bd"/>
-<path d="M220 480 L60 680 M124 600 L200 680" transform="translate(1139.2 1290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 700 L260 480 M100 590 L220 590" transform="translate(1134.8 1290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1300" y="1250" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="1314" y="1282" font-size="24" fill="#555">st  stop</text>
 <line x1="1320" x2="1540" y1="1444.0" y2="1444.0" stroke="#9bd"/>
-<path d="M60 540 L140 680 L300 480" transform="translate(1390.4 1290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 520 L220 696 L380 520" transform="translate(1381.6 1290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="0" y="1500" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="14" y="1532" font-size="24" fill="#555">stɹ  string</text>
 <line x1="20" x2="240" y1="1694.0" y2="1694.0" stroke="#9bd"/>
@@ -171,7 +171,7 @@
 <rect x="0" y="1750" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="14" y="1782" font-size="24" fill="#555">θɹ  three</text>
 <line x1="20" x2="240" y1="1944.0" y2="1944.0" stroke="#9bd"/>
-<path d="M60 700 L260 480 M406 484 L303 564 L260 480" transform="translate(78.74000000000001 1790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 700 L260 480 L303 564 L406 484" transform="translate(78.74000000000001 1790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="260" y="1750" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="274" y="1782" font-size="24" fill="#555">nd  hand</text>
 <line x1="280" x2="500" y1="1944.0" y2="1944.0" stroke="#9bd"/>
@@ -219,7 +219,7 @@
 <rect x="0" y="2250" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="14" y="2282" font-size="24" fill="#555">sl  slow</text>
 <line x1="20" x2="240" y1="2444.0" y2="2444.0" stroke="#9bd"/>
-<path d="M130 450 C90 540 60 630 100 670 C170 640 310 530 260 500 C210 480 130 590 100 670 C170 700 270 690 360 695" transform="translate(83.8 2290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M90 420 L90 680 L290 680 M40 550 L150 550" transform="translate(91.5 2290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="260" y="2250" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="274" y="2282" font-size="24" fill="#555">ɹl  Carl</text>
 <line x1="280" x2="500" y1="2444.0" y2="2444.0" stroke="#9bd"/>
@@ -241,375 +241,407 @@
 <line x1="1320" x2="1540" y1="2444.0" y2="2444.0" stroke="#9bd"/>
 <path d="M70 480 C150 480 220 580 210 650 C200 720 90 720 100 640 C110 570 200 520 290 440" transform="translate(1391.5 2290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="0" y="2500" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="14" y="2532" font-size="24" fill="#555">wʌ  what</text>
+<text x="14" y="2532" font-size="24" fill="#555">sp  spot</text>
 <line x1="20" x2="240" y1="2694.0" y2="2694.0" stroke="#9bd"/>
-<path d="M60 590 C70 680 120 690 160 630 L240 470 L300 660" transform="translate(90.4 2540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250 465 C210 425 80 425 80 500 C80 570 250 550 250 625 C250 710 110 720 60 660" transform="translate(95.9 2540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="260" y="2500" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="274" y="2532" font-size="24" fill="#555">aʊ  shout</text>
+<text x="274" y="2532" font-size="24" fill="#555">dɹ  drive</text>
 <line x1="280" x2="500" y1="2694.0" y2="2694.0" stroke="#9bd"/>
-<path d="M200 420 C125 420 65 480 65 555 C65 630 125 690 200 690 C276 690 335 630 335 555 C335 480 276 420 200 420 Z M122 449 C122 449 171 498 208 509 C252 523 269 518 309 503 C348 488 391 431 391 431" transform="translate(340.5 2540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 670 L252 459 C285 423 270 398 235 402 C200 406 188 435 210 458 C240 489 318 510 318 548 L180 700" transform="translate(348.2 2540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="520" y="2500" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="534" y="2532" font-size="24" fill="#555">-cious</text>
+<text x="534" y="2532" font-size="24" fill="#555">mp  jump</text>
 <line x1="540" x2="760" y1="2694.0" y2="2694.0" stroke="#9bd"/>
-<path d="M140 520 L264 668 L60 550 L167 687" transform="translate(614.36 2540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 550 L330 550 L270 890" transform="translate(607.1 2540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="780" y="2500" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="794" y="2532" font-size="24" fill="#555">have</text>
+<text x="794" y="2532" font-size="24" fill="#555">ks  thanks</text>
 <line x1="800" x2="1020" y1="2694.0" y2="2694.0" stroke="#9bd"/>
-<path d="M110 390 C220 340 300 430 270 560 C240 700 90 720 90 620 C90 540 200 520 265 575" transform="translate(870.4 2540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M80 480 L300 700 M300 480 L80 700" transform="translate(870.4 2540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1040" y="2500" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1054" y="2532" font-size="24" fill="#555">have to</text>
+<text x="1054" y="2532" font-size="24" fill="#555">ld  told</text>
 <line x1="1060" x2="1280" y1="2694.0" y2="2694.0" stroke="#9bd"/>
-<path d="M80 390 C190 340 270 430 240 560 C210 700 60 720 60 620 C60 540 170 520 235 575 M130 440 L310 390" transform="translate(1129.3 2540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M270 520 C220 440 70 460 70 580 C70 700 220 730 270 630 L270 250 L270 700" transform="translate(1132.6 2540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1300" y="2500" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1314" y="2532" font-size="24" fill="#555">haven't</text>
+<text x="1314" y="2532" font-size="24" fill="#555">kt  asked</text>
 <line x1="1320" x2="1540" y1="2694.0" y2="2694.0" stroke="#9bd"/>
-<path d="M80 390 C190 340 270 430 240 560 C210 700 60 720 60 620 C60 540 170 520 235 575 M60 730 L270 730 L362 515" transform="translate(1383.58 2540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M80 250 L80 700 L80 580 L270 450 L80 580 L280 700" transform="translate(1392.6 2540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="0" y="2750" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="14" y="2782" font-size="24" fill="#555">-ite/-ide</text>
+<text x="14" y="2782" font-size="24" fill="#555">wʌ  what</text>
 <line x1="20" x2="240" y1="2944.0" y2="2944.0" stroke="#9bd"/>
-<path d="M278 693 L401 558 C401 558 388 539 373 542 C362 544 355 551 354 561 C352 574 366 595 366 595 M70 348 L60 680 L175 578 M292 356 L282 688" transform="translate(79.28999999999999 2790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 590 C70 680 120 690 160 630 L240 470 L300 660" transform="translate(90.4 2790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="260" y="2750" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="274" y="2782" font-size="24" fill="#555">-ment</text>
+<text x="274" y="2782" font-size="24" fill="#555">aʊ  shout</text>
 <line x1="280" x2="500" y1="2944.0" y2="2944.0" stroke="#9bd"/>
-<path d="M60 520 L340 520 M250 580 L370 580 L490 440" transform="translate(329.5 2790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 440 C55 600 70 695 130 695 C185 695 200 610 200 520 C200 610 215 695 270 695 C330 695 345 600 340 440" transform="translate(345.45 2790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="520" y="2750" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="534" y="2782" font-size="24" fill="#555">-ive</text>
+<text x="534" y="2782" font-size="24" fill="#555">-cious</text>
 <line x1="540" x2="760" y1="2944.0" y2="2944.0" stroke="#9bd"/>
-<path d="M80 410 C180 500 180 610 80 700" transform="translate(625.8 2790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M290 250 C230 220 195 280 185 380 L155 760 C145 880 110 910 50 885 M70 570 L270 570" transform="translate(611.5 2790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="780" y="2750" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="794" y="2782" font-size="24" fill="#555">-mance</text>
+<text x="794" y="2782" font-size="24" fill="#555">have</text>
 <line x1="800" x2="1020" y1="2944.0" y2="2944.0" stroke="#9bd"/>
-<path d="M60 560 L384 561 C384 561 348 627 317 626 C266 624 273 502 273 502" transform="translate(861.16 2790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110 390 C220 340 300 430 270 560 C240 700 90 720 90 620 C90 540 200 520 265 575" transform="translate(870.4 2790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1040" y="2750" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1054" y="2782" font-size="24" fill="#555">-ion/-ian</text>
+<text x="1054" y="2782" font-size="24" fill="#555">have to</text>
 <line x1="1060" x2="1280" y1="2944.0" y2="2944.0" stroke="#9bd"/>
-<path d="M60 471 L278 471 M95 653 L185 483 L275 653" transform="translate(1132.82 2790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M80 390 C190 340 270 430 240 560 C210 700 60 720 60 620 C60 540 170 520 235 575 M130 440 L310 390" transform="translate(1129.3 2790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1300" y="2750" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1314" y="2782" font-size="24" fill="#555">-ning</text>
+<text x="1314" y="2782" font-size="24" fill="#555">haven't</text>
 <line x1="1320" x2="1540" y1="2944.0" y2="2944.0" stroke="#9bd"/>
-<path d="M100 450 L220 450 M60 530 L290 530 C223 545 154 557 149 611 C143 669 220 680 290 680" transform="translate(1391.5 2790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M370 370 L100 398 C230 392 290 450 270 560 C240 700 90 720 90 620 C90 540 200 520 265 575" transform="translate(1382.7 2790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="0" y="3000" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="14" y="3032" font-size="24" fill="#555">n't</text>
+<text x="14" y="3032" font-size="24" fill="#555">-ite</text>
 <line x1="20" x2="240" y1="3194.0" y2="3194.0" stroke="#9bd"/>
-<path d="M60 690 L180 690 L260 580" transform="translate(94.8 3040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M70 348 L60 680 L175 578" transform="translate(104.15 3040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="260" y="3000" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="274" y="3032" font-size="24" fill="#555">-ed</text>
+<text x="274" y="3032" font-size="24" fill="#555">-ide</text>
 <line x1="280" x2="500" y1="3194.0" y2="3194.0" stroke="#9bd"/>
-<path d="M60 650 L150 550" transform="translate(366.9 3040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M70 356 L60 688 M56 693 L179 558 C179 558 166 539 151 542 C140 544 133 551 132 561 C130 574 144 595 144 595" transform="translate(363.6 3040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="520" y="3000" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="534" y="3032" font-size="24" fill="#555">-s</text>
+<text x="534" y="3032" font-size="24" fill="#555">-ment</text>
 <line x1="540" x2="760" y1="3194.0" y2="3194.0" stroke="#9bd"/>
-<path d="M60 520 L100 560" transform="translate(632.4 3040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 520 L340 520 M250 580 L370 580 L490 440" transform="translate(589.5 3040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="780" y="3000" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="794" y="3032" font-size="24" fill="#555">am</text>
+<text x="794" y="3032" font-size="24" fill="#555">-ive</text>
 <line x1="800" x2="1020" y1="3194.0" y2="3194.0" stroke="#9bd"/>
-<path d="M60 550 L380 550" transform="translate(861.6 3040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M80 410 C180 500 180 610 80 700" transform="translate(885.8 3040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1040" y="3000" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1054" y="3032" font-size="24" fill="#555">on</text>
+<text x="1054" y="3032" font-size="24" fill="#555">-mance</text>
 <line x1="1060" x2="1280" y1="3194.0" y2="3194.0" stroke="#9bd"/>
-<path d="M60 390 L260 390 M160 470 C121 470 90 501 90 540 C90 579 121 610 160 610 C199 610 230 579 230 540 C230 501 199 470 160 470 Z" transform="translate(1134.8 3040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 560 L384 561 C384 561 348 627 317 626 C266 624 273 502 273 502" transform="translate(1121.16 3040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1300" y="3000" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1314" y="3032" font-size="24" fill="#555">no</text>
+<text x="1314" y="3032" font-size="24" fill="#555">-ion/-ian</text>
 <line x1="1320" x2="1540" y1="3194.0" y2="3194.0" stroke="#9bd"/>
-<path d="M160 470 C121 470 90 501 90 540 C90 579 121 610 160 610 C199 610 230 579 230 540 C230 501 199 470 160 470 Z M60 690 L260 690" transform="translate(1394.8 3040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 471 L278 471 M95 653 L185 483 L275 653" transform="translate(1392.82 3040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="0" y="3250" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="14" y="3282" font-size="24" fill="#555">if</text>
+<text x="14" y="3282" font-size="24" fill="#555">-ning</text>
 <line x1="20" x2="240" y1="3444.0" y2="3444.0" stroke="#9bd"/>
-<path d="M100 500 C130 550 120 600 60 660" transform="translate(109.1 3290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M90 340 L250 340 M60 440 C160 370 280 440 280 560 C280 690 150 730 60 650" transform="translate(92.6 3290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="260" y="3250" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="274" y="3282" font-size="24" fill="#555">has to</text>
+<text x="274" y="3282" font-size="24" fill="#555">n't</text>
 <line x1="280" x2="500" y1="3444.0" y2="3444.0" stroke="#9bd"/>
-<path d="M178 542 C161 512 140 502 118 502 C85 504 60 542 60 579 C60 625 93 650 123 650 C163 650 161 579 178 542 C206 579 233 625 269 645 L367 542" transform="translate(343.03 3290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 690 L180 690 L260 580" transform="translate(354.8 3290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="520" y="3250" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="534" y="3282" font-size="24" fill="#555">hasn't</text>
+<text x="534" y="3282" font-size="24" fill="#555">-ed</text>
 <line x1="540" x2="760" y1="3444.0" y2="3444.0" stroke="#9bd"/>
-<path d="M181 577 C163 547 140 537 120 537 C85 539 60 577 60 617 C60 662 93 687 120 690 C161 690 161 615 181 577 C201 617 233 655 264 677 M60 730 L270 730 L362 515" transform="translate(603.58 3290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 500 L150 401" transform="translate(626.9 3290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="780" y="3250" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="794" y="3282" font-size="24" fill="#555">did</text>
+<text x="794" y="3282" font-size="24" fill="#555">-s</text>
 <line x1="800" x2="1020" y1="3444.0" y2="3444.0" stroke="#9bd"/>
-<path d="M60 690 L160 460 M200 690 L300 460 M90 575 L280 575" transform="translate(870.4 3290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 630 L125 700" transform="translate(889.65 3290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1040" y="3250" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1054" y="3282" font-size="24" fill="#555">didn't</text>
+<text x="1054" y="3282" font-size="24" fill="#555">am</text>
 <line x1="1060" x2="1280" y1="3444.0" y2="3444.0" stroke="#9bd"/>
-<path d="M60 690 L160 460 M200 690 L300 460 M90 575 L280 575 M80 730 L320 730 L410 610" transform="translate(1118.3 3290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 550 L380 550" transform="translate(1121.6 3290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1300" y="3250" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1314" y="3282" font-size="24" fill="#555">he did</text>
+<text x="1314" y="3282" font-size="24" fill="#555">on</text>
 <line x1="1320" x2="1540" y1="3444.0" y2="3444.0" stroke="#9bd"/>
-<path d="M77 275 C77 275 95 302 92 319 C89 337 60 359 60 359 M155 690 L255 460 M295 690 L395 460 M185 575 L375 575" transform="translate(1379.95 3290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M222 540 C205 510 180 500 150 500 C100 500 70 540 70 598 C70 660 100 695 140 695 C190 695 225 630 225 500 L225 655 C227 688 245 698 275 678" transform="translate(1393.15 3290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="0" y="3500" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="14" y="3532" font-size="24" fill="#555">he didn't</text>
+<text x="14" y="3532" font-size="24" fill="#555">no</text>
 <line x1="20" x2="240" y1="3694.0" y2="3694.0" stroke="#9bd"/>
-<path d="M77 275 C77 275 95 302 92 319 C89 337 60 359 60 359 M155 690 L255 460 M295 690 L395 460 M185 575 L375 575 M175 730 L415 730 L505 610" transform="translate(67.85 3540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M170 480 C109 480 60 529 60 590 C60 651 109 700 170 700 C231 700 280 651 280 590 C280 529 231 480 170 480 Z" transform="translate(92.6 3540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="260" y="3500" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="274" y="3532" font-size="24" fill="#555">she did</text>
+<text x="274" y="3532" font-size="24" fill="#555">if</text>
 <line x1="280" x2="500" y1="3694.0" y2="3694.0" stroke="#9bd"/>
-<path d="M60 380 L170 690 L190 560 M250 690 L350 460 M390 690 L490 460 M280 575 L470 575" transform="translate(329.5 3540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100 500 C130 550 120 600 60 660" transform="translate(369.1 3540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="520" y="3500" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="534" y="3532" font-size="24" fill="#555">she didn't</text>
+<text x="534" y="3532" font-size="24" fill="#555">has to</text>
 <line x1="540" x2="760" y1="3694.0" y2="3694.0" stroke="#9bd"/>
-<path d="M60 380 L170 690 L190 560 M250 690 L350 460 M390 690 L490 460 M280 575 L470 575 M270 730 L510 730 L600 610" transform="translate(577.4 3540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M80 390 C190 340 270 430 240 560 C210 700 60 720 60 620 C60 540 170 520 235 575 M130 440 L310 390" transform="translate(609.3 3540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="780" y="3500" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="794" y="3532" font-size="24" fill="#555">do</text>
+<text x="794" y="3532" font-size="24" fill="#555">hasn't</text>
 <line x1="800" x2="1020" y1="3694.0" y2="3694.0" stroke="#9bd"/>
-<path d="M60 700 L260 480 C260 480 239 449 214 453 C197 456 185 468 183 485 C180 506 203 539 203 539" transform="translate(874.8 3540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M370 370 L100 398 C230 392 290 450 270 560 C240 700 90 720 90 620 C90 540 200 520 265 575" transform="translate(862.7 3540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1040" y="3500" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1054" y="3532" font-size="24" fill="#555">don't</text>
+<text x="1054" y="3532" font-size="24" fill="#555">did</text>
 <line x1="1060" x2="1280" y1="3694.0" y2="3694.0" stroke="#9bd"/>
-<path d="M60 500 L90 690 L230 690 L330 520" transform="translate(1127.1 3540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 690 L160 460 L210 690 L310 460" transform="translate(1129.3 3540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1300" y="3500" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1314" y="3532" font-size="24" fill="#555">does</text>
+<text x="1314" y="3532" font-size="24" fill="#555">didn't</text>
 <line x1="1320" x2="1540" y1="3694.0" y2="3694.0" stroke="#9bd"/>
-<path d="M180 440 L60 690 L240 690" transform="translate(1397.0 3540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 690 L160 460 L210 690 L310 460 M80 730 L320 730 L410 610" transform="translate(1378.3 3540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="0" y="3750" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="14" y="3782" font-size="24" fill="#555">will</text>
+<text x="14" y="3782" font-size="24" fill="#555">he did</text>
 <line x1="20" x2="240" y1="3944.0" y2="3944.0" stroke="#9bd"/>
-<path d="M60 420 L60 680 L260 680" transform="translate(94.8 3790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M77 275 C77 275 95 302 92 319 C89 337 60 359 60 359 M155 690 L255 460 L305 690 L405 460" transform="translate(78.85 3790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="260" y="3750" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="274" y="3782" font-size="24" fill="#555">won't</text>
+<text x="274" y="3782" font-size="24" fill="#555">he didn't</text>
 <line x1="280" x2="500" y1="3944.0" y2="3944.0" stroke="#9bd"/>
-<path d="M260 470 L60 470 L60 690 L260 690" transform="translate(354.8 3790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M77 275 C77 275 95 302 92 319 C89 337 60 359 60 359 M155 690 L255 460 L305 690 L405 460 M175 730 L415 730 L505 610" transform="translate(327.85 3790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="520" y="3750" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="534" y="3782" font-size="24" fill="#555">he will</text>
+<text x="534" y="3782" font-size="24" fill="#555">she did</text>
 <line x1="540" x2="760" y1="3944.0" y2="3944.0" stroke="#9bd"/>
-<path d="M77 275 C77 275 95 302 92 319 C89 337 60 359 60 359 M185 420 L185 680 L385 680" transform="translate(601.05 3790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M290 250 C230 220 195 280 185 380 L155 760 C145 880 110 910 50 885 M310 690 L410 460 L460 690 L560 460" transform="translate(581.8 3790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="780" y="3750" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="794" y="3782" font-size="24" fill="#555">he won't</text>
+<text x="794" y="3782" font-size="24" fill="#555">she didn't</text>
 <line x1="800" x2="1020" y1="3944.0" y2="3944.0" stroke="#9bd"/>
-<path d="M77 275 C77 275 95 302 92 319 C89 337 60 359 60 359 M385 470 L185 470 L185 690 L385 690" transform="translate(861.05 3790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M290 250 C230 220 195 280 185 380 L155 760 C145 880 110 910 50 885 M310 690 L410 460 L460 690 L560 460 M330 730 L570 730 L660 610" transform="translate(830.8 3790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1040" y="3750" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1054" y="3782" font-size="24" fill="#555">she will</text>
+<text x="1054" y="3782" font-size="24" fill="#555">do</text>
 <line x1="1060" x2="1280" y1="3944.0" y2="3944.0" stroke="#9bd"/>
-<path d="M60 380 L170 690 L190 560 M280 420 L280 680 L480 680" transform="translate(1110.6 3790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 700 L260 480 C260 480 239 449 214 453 C197 456 185 468 183 485 C180 506 203 539 203 539" transform="translate(1134.8 3790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1300" y="3750" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1314" y="3782" font-size="24" fill="#555">she won't</text>
+<text x="1314" y="3782" font-size="24" fill="#555">don't</text>
 <line x1="1320" x2="1540" y1="3944.0" y2="3944.0" stroke="#9bd"/>
-<path d="M60 380 L170 690 L190 560 M480 470 L280 470 L280 690 L480 690" transform="translate(1370.6 3790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 500 L60 690 L320 690 L320 500" transform="translate(1388.2 3790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="0" y="4000" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="14" y="4032" font-size="24" fill="#555">can</text>
+<text x="14" y="4032" font-size="24" fill="#555">does</text>
 <line x1="20" x2="240" y1="4194.0" y2="4194.0" stroke="#9bd"/>
-<path d="M260 420 L60 550 L260 680" transform="translate(94.8 4040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M180 440 L60 690 L240 690" transform="translate(97.0 4040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="260" y="4000" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="274" y="4032" font-size="24" fill="#555">can't</text>
+<text x="274" y="4032" font-size="24" fill="#555">will</text>
 <line x1="280" x2="500" y1="4194.0" y2="4194.0" stroke="#9bd"/>
-<path d="M260 420 L60 550 L260 680 M350 690 L470 690 L550 580" transform="translate(322.9 4040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 420 L60 680 L260 680" transform="translate(354.8 4040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="520" y="4000" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="534" y="4032" font-size="24" fill="#555">for</text>
+<text x="534" y="4032" font-size="24" fill="#555">won't</text>
 <line x1="540" x2="760" y1="4194.0" y2="4194.0" stroke="#9bd"/>
-<path d="M100 500 C130 550 120 600 60 660 M200 660 C190 480 270 420 380 440" transform="translate(601.6 4040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M260 470 L60 470 L60 690 L260 690" transform="translate(614.8 4040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="780" y="4000" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="794" y="4032" font-size="24" fill="#555">me</text>
+<text x="794" y="4032" font-size="24" fill="#555">he will</text>
 <line x1="800" x2="1020" y1="4194.0" y2="4194.0" stroke="#9bd"/>
-<path d="M60 550 L300 550 M330 480 L332 486" transform="translate(866.88 4040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M77 275 C77 275 95 302 92 319 C89 337 60 359 60 359 M185 420 L185 680 L385 680" transform="translate(861.05 4040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1040" y="4000" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1054" y="4032" font-size="24" fill="#555">done</text>
+<text x="1054" y="4032" font-size="24" fill="#555">he won't</text>
 <line x1="1060" x2="1280" y1="4194.0" y2="4194.0" stroke="#9bd"/>
-<path d="M60 644 L260 424 C260 424 239 393 214 397 C197 400 185 412 183 429 C180 450 206 483 206 483 L356 483" transform="translate(1124.24 4040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M77 275 C77 275 95 302 92 319 C89 337 60 359 60 359 M385 470 L185 470 L185 690 L385 690" transform="translate(1121.05 4040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1300" y="4000" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1314" y="4032" font-size="24" fill="#555">it is</text>
+<text x="1314" y="4032" font-size="24" fill="#555">she will</text>
 <line x1="1320" x2="1540" y1="4194.0" y2="4194.0" stroke="#9bd"/>
-<path d="M60 558 L304 558 M234 440 L70 692 M164 560 L240 676" transform="translate(1389.96 4040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M290 250 C230 220 195 280 185 380 L155 760 C145 880 110 910 50 885 M380 420 L380 680 L580 680" transform="translate(1359.6 4040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="0" y="4250" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="14" y="4282" font-size="24" fill="#555">was</text>
+<text x="14" y="4282" font-size="24" fill="#555">she won't</text>
 <line x1="20" x2="240" y1="4444.0" y2="4444.0" stroke="#9bd"/>
-<path d="M60 590 C70 680 120 690 160 630 L240 470 L300 660" transform="translate(90.4 4290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M290 250 C230 220 195 280 185 380 L155 760 C145 880 110 910 50 885 M580 470 L380 470 L380 690 L580 690" transform="translate(59.599999999999994 4290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="260" y="4250" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="274" y="4282" font-size="24" fill="#555">what</text>
+<text x="274" y="4282" font-size="24" fill="#555">can</text>
 <line x1="280" x2="500" y1="4444.0" y2="4444.0" stroke="#9bd"/>
-<path d="M60 590 C70 680 120 690 160 630 L240 470 L300 660 M390 700 L590 480" transform="translate(318.5 4290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M260 420 L60 550 L260 680" transform="translate(354.8 4290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="520" y="4250" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="534" y="4282" font-size="24" fill="#555">him</text>
+<text x="534" y="4282" font-size="24" fill="#555">can't</text>
 <line x1="540" x2="760" y1="4444.0" y2="4444.0" stroke="#9bd"/>
-<path d="M60 500 L110 600 L340 570" transform="translate(606.0 4290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M260 420 L60 550 L260 680 M350 690 L470 690 L550 580" transform="translate(582.9 4290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="780" y="4250" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="794" y="4282" font-size="24" fill="#555">her</text>
+<text x="794" y="4282" font-size="24" fill="#555">for</text>
 <line x1="800" x2="1020" y1="4444.0" y2="4444.0" stroke="#9bd"/>
-<path d="M60 344 C60 344 116 363 119 397 C121 427 82 452 66 460 C63 462 155 461 155 461 M155 461 C155 461 99 480 96 515 C93 552 155 581 155 581" transform="translate(886.35 4290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100 500 C130 550 120 600 60 660 M200 660 C190 480 270 420 380 440" transform="translate(861.6 4290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1040" y="4250" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1054" y="4282" font-size="24" fill="#555">is to</text>
+<text x="1054" y="4282" font-size="24" fill="#555">me</text>
 <line x1="1060" x2="1280" y1="4444.0" y2="4444.0" stroke="#9bd"/>
-<path d="M60 540 L140 680 L300 480" transform="translate(1130.4 4290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 550 L300 550 M330 480 L332 486" transform="translate(1126.88 4290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1300" y="4250" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1314" y="4282" font-size="24" fill="#555">abbrev.</text>
+<text x="1314" y="4282" font-size="24" fill="#555">done</text>
 <line x1="1320" x2="1540" y1="4444.0" y2="4444.0" stroke="#9bd"/>
-<path d="M60 660 L150 470 L240 660 M360 250 C320 430 300 560 320 640 C354 733 476 657 501 574 C504 565 437 590 430 563 C425 544 567 558 567 552 M627 350 C787 450 787 600 627 730" transform="translate(1336.83 4290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 644 L260 424 C260 424 239 393 214 397 C197 400 185 412 183 429 C180 450 206 483 206 483 L356 483" transform="translate(1384.24 4290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="0" y="4500" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="14" y="4532" font-size="24" fill="#555">with</text>
+<text x="14" y="4532" font-size="24" fill="#555">it is</text>
 <line x1="20" x2="240" y1="4694.0" y2="4694.0" stroke="#9bd"/>
-<path d="M60 603 L260 383 M200 533 L260 383 M121 334 C91 334 71 354 71 384 C71 414 91 434 121 434 C151 434 171 414 171 384 C171 354 151 334 121 334 Z" transform="translate(94.8 4540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 558 L304 558 M234 440 L70 692 M164 560 L240 676" transform="translate(89.96000000000001 4540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="260" y="4500" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="274" y="4532" font-size="24" fill="#555">without</text>
+<text x="274" y="4532" font-size="24" fill="#555">was</text>
 <line x1="280" x2="500" y1="4694.0" y2="4694.0" stroke="#9bd"/>
-<path d="M60 700 L260 480 M200 630 L260 480 M485 420 C410 420 350 480 350 555 C350 630 410 690 485 690 C561 690 620 630 620 555 C620 480 561 420 485 420 Z M407 449 C407 449 456 498 493 509 C537 523 554 518 594 503 C633 488 676 431 676 431" transform="translate(309.04 4540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 590 C70 680 120 690 160 630 L240 470 L300 660" transform="translate(350.4 4540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="520" y="4500" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="534" y="4532" font-size="24" fill="#555">correct</text>
+<text x="534" y="4532" font-size="24" fill="#555">what</text>
 <line x1="540" x2="760" y1="4694.0" y2="4694.0" stroke="#9bd"/>
-<path d="M60 590 L130 680 C210 560 320 480 460 440" transform="translate(592.8 4540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 590 C70 680 120 690 160 630 L240 470 L300 660 M390 700 L590 480" transform="translate(578.5 4540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="780" y="4500" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="794" y="4532" font-size="24" fill="#555">between</text>
+<text x="794" y="4532" font-size="24" fill="#555">him</text>
 <line x1="800" x2="1020" y1="4694.0" y2="4694.0" stroke="#9bd"/>
-<path d="M120 250 C80 430 60 560 80 640 C120 750 260 690 250 580 C240 480 120 500 80 610 M350 700 L550 480" transform="translate(842.9 4540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 500 L110 600 L340 570" transform="translate(866.0 4540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1040" y="4500" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1054" y="4532" font-size="24" fill="#555">info</text>
+<text x="1054" y="4532" font-size="24" fill="#555">her</text>
 <line x1="1060" x2="1280" y1="4694.0" y2="4694.0" stroke="#9bd"/>
-<path d="M60 550 L180 550 M240 350 C400 450 400 600 240 730" transform="translate(1119.4 4540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 344 C60 344 116 363 119 397 C121 427 82 452 66 460 C63 462 155 461 155 461 M155 461 C155 461 99 480 96 515 C93 552 155 581 155 581" transform="translate(1146.35 4540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1300" y="4500" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1314" y="4532" font-size="24" fill="#555">versus</text>
+<text x="1314" y="4532" font-size="24" fill="#555">is to</text>
 <line x1="1320" x2="1540" y1="4694.0" y2="4694.0" stroke="#9bd"/>
-<path d="M60 350 C220 450 220 600 60 730 M220 500 L400 640" transform="translate(1379.4 4540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 520 L220 696 L380 520" transform="translate(1381.6 4540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="0" y="4750" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="14" y="4782" font-size="24" fill="#555">play/place</text>
+<text x="14" y="4782" font-size="24" fill="#555">abbrev.</text>
 <line x1="20" x2="240" y1="4944.0" y2="4944.0" stroke="#9bd"/>
-<path d="M110 420 L60 800 M85 610 L260 610" transform="translate(94.8 4790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 660 L150 470 L240 660 M360 250 C320 430 300 560 320 640 C354 733 476 657 501 574 C504 565 437 590 430 563 C425 544 567 558 567 552 M627 350 C787 450 787 600 627 730" transform="translate(36.83 4790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="260" y="4750" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="274" y="4782" font-size="24" fill="#555">another</text>
+<text x="274" y="4782" font-size="24" fill="#555">with</text>
 <line x1="280" x2="500" y1="4944.0" y2="4944.0" stroke="#9bd"/>
-<path d="M60 469 L180 469 M82 689 L282 469 M428 473 L325 552 L282 469" transform="translate(336.32 4790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 603 L260 383 L200 533 M121 334 C91 334 71 354 71 384 C71 414 91 434 121 434 C151 434 171 414 171 384 C171 354 151 334 121 334 Z" transform="translate(354.8 4790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="520" y="4750" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="534" y="4782" font-size="24" fill="#555">again</text>
+<text x="534" y="4782" font-size="24" fill="#555">without</text>
 <line x1="540" x2="760" y1="4944.0" y2="4944.0" stroke="#9bd"/>
-<path d="M60 660 L150 470 L240 660 M550 440 C450 370 330 440 330 560 C330 690 460 730 550 650" transform="translate(582.9 4790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 700 L260 480 L200 630 M410 440 C405 600 420 695 480 695 C535 695 550 610 550 520 C550 610 565 695 620 695 C680 695 695 600 690 440" transform="translate(566.95 4790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="780" y="4750" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="794" y="4782" font-size="24" fill="#555">against</text>
+<text x="794" y="4782" font-size="24" fill="#555">correct</text>
 <line x1="800" x2="1020" y1="4944.0" y2="4944.0" stroke="#9bd"/>
-<path d="M280 440 C180 370 60 440 60 560 C60 690 190 730 280 650 M370 540 L450 680 L610 480" transform="translate(836.3 4790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 590 L130 680 C210 560 320 480 460 440" transform="translate(852.8 4790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1040" y="4750" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1054" y="4782" font-size="24" fill="#555">of course</text>
+<text x="1054" y="4782" font-size="24" fill="#555">between</text>
 <line x1="1060" x2="1280" y1="4944.0" y2="4944.0" stroke="#9bd"/>
-<path d="M60 350 C220 450 220 600 60 730 M510 420 L310 550 L510 680" transform="translate(1107.3 4790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M120 250 C80 430 60 560 80 640 C120 750 260 690 250 580 C240 480 120 500 80 610 M350 700 L550 480" transform="translate(1102.9 4790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1300" y="4750" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1314" y="4782" font-size="24" fill="#555">forward</text>
+<text x="1314" y="4782" font-size="24" fill="#555">info</text>
 <line x1="1320" x2="1540" y1="4944.0" y2="4944.0" stroke="#9bd"/>
-<path d="M100 500 C130 550 120 600 60 660 M200 660 C190 480 270 420 380 440 M440 700 L640 480 C640 480 619 449 594 453 C577 456 565 468 563 485 C560 506 583 539 583 539" transform="translate(1353.0 4790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 550 L180 550 M240 350 C400 450 400 600 240 730" transform="translate(1379.4 4790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="0" y="5000" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="14" y="5032" font-size="24" fill="#555">outscale</text>
+<text x="14" y="5032" font-size="24" fill="#555">versus</text>
 <line x1="20" x2="240" y1="5194.0" y2="5194.0" stroke="#9bd"/>
-<path d="M195 420 C120 420 60 480 60 555 C60 630 120 690 195 690 C271 690 330 630 330 555 C330 480 271 420 195 420 Z M117 449 C117 449 166 498 203 509 C247 523 264 518 304 503 C343 488 386 431 386 431 M446 700 L646 480 M706 420 L776 560 L706 580 L756 690 M836 420 L836 680 L1036 680" transform="translate(9.439999999999998 5040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 350 C220 450 220 600 60 730 M220 520 L380 696" transform="translate(81.6 5040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="260" y="5000" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="274" y="5032" font-size="24" fill="#555">minute</text>
+<text x="274" y="5032" font-size="24" fill="#555">play/place</text>
 <line x1="280" x2="500" y1="5194.0" y2="5194.0" stroke="#9bd"/>
-<path d="M60 520 L340 520 M218 580 L346 580" transform="translate(345.34000000000003 5040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110 420 L60 800 M85 610 L260 610" transform="translate(354.8 5040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="520" y="5000" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="534" y="5032" font-size="24" fill="#555">hour</text>
+<text x="534" y="5032" font-size="24" fill="#555">another</text>
 <line x1="540" x2="760" y1="5194.0" y2="5194.0" stroke="#9bd"/>
-<path d="M77 275 C77 275 95 302 92 319 C89 337 60 359 60 359 M165 660 C155 480 235 420 345 440" transform="translate(605.45 5040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 469 L180 469 M82 689 L282 469 M428 473 L325 552 L282 469" transform="translate(596.3199999999999 5040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="780" y="5000" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="794" y="5032" font-size="24" fill="#555">day</text>
+<text x="794" y="5032" font-size="24" fill="#555">again</text>
 <line x1="800" x2="1020" y1="5194.0" y2="5194.0" stroke="#9bd"/>
-<path d="M170 329 C100 329 60 389 60 459 C60 539 100 599 170 599 C240 599 280 539 280 459 C280 389 240 329 170 329 Z M60 459 L280 459" transform="translate(872.6 5040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 660 L150 470 L240 660 M550 440 C450 370 330 440 330 560 C330 690 460 730 550 650" transform="translate(842.9 5040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1040" y="5000" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1054" y="5032" font-size="24" fill="#555">month</text>
+<text x="1054" y="5032" font-size="24" fill="#555">against</text>
 <line x1="1060" x2="1280" y1="5194.0" y2="5194.0" stroke="#9bd"/>
-<path d="M60 520 L180 520 M60 590 L160 590 M190 690 L260 540 L310 570" transform="translate(1129.3 5040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M280 440 C180 370 60 440 60 560 C60 690 190 730 280 650 M370 520 L530 696 L690 520" transform="translate(1087.5 5040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1300" y="5000" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1314" y="5032" font-size="24" fill="#555">year</text>
+<text x="1314" y="5032" font-size="24" fill="#555">of course</text>
 <line x1="1320" x2="1540" y1="5194.0" y2="5194.0" stroke="#9bd"/>
-<path d="M60 500 L62 506 M60 610 L62 616 M160 660 C150 480 230 420 340 440" transform="translate(1386.0 5040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 350 C220 450 220 600 60 730 M510 420 L310 550 L510 680" transform="translate(1367.3 5040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="0" y="5250" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="14" y="5282" font-size="24" fill="#555">would be</text>
+<text x="14" y="5282" font-size="24" fill="#555">forward</text>
 <line x1="20" x2="240" y1="5444.0" y2="5444.0" stroke="#9bd"/>
-<path d="M70 470 C60 620 90 690 140 680 C200 660 220 560 230 470 M320 700 L520 480 C520 480 499 449 474 453 C457 456 445 468 443 485 C440 506 463 539 463 539 M670 250 C630 430 610 560 630 640 C670 750 810 690 800 580 C790 480 670 500 630 610" transform="translate(34.3 5290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100 500 C130 550 120 600 60 660 M200 660 C190 480 270 420 380 440 M440 700 L640 480 C640 480 619 449 594 453 C577 456 565 468 563 485 C560 506 583 539 583 539" transform="translate(53.0 5290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="260" y="5250" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="274" y="5282" font-size="24" fill="#555">would</text>
+<text x="274" y="5282" font-size="24" fill="#555">outscale</text>
 <line x1="280" x2="500" y1="5444.0" y2="5444.0" stroke="#9bd"/>
-<path d="M70 470 C60 620 90 690 140 680 C200 660 220 560 230 470 M320 700 L520 480 C520 480 499 449 474 453 C457 456 445 468 443 485 C440 506 463 539 463 539" transform="translate(326.2 5290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 440 C55 600 70 695 130 695 C185 695 200 610 200 520 C200 610 215 695 270 695 C330 695 345 600 340 440 M446 700 L646 480 M706 420 L776 560 L706 580 L756 690 M836 420 L836 680 L1036 680" transform="translate(269.44 5290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="520" y="5250" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="534" y="5282" font-size="24" fill="#555">wouldn't</text>
+<text x="534" y="5282" font-size="24" fill="#555">minute</text>
 <line x1="540" x2="760" y1="5444.0" y2="5444.0" stroke="#9bd"/>
-<path d="M70 470 C60 620 90 690 140 680 C200 660 220 560 230 470 M290 700 L490 480 C490 480 469 449 444 453 C427 456 415 468 413 485 C410 506 433 539 433 539 M550 690 L670 690 L750 580" transform="translate(560.9 5290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 520 L340 520 M218 580 L346 580" transform="translate(605.34 5290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="780" y="5250" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="794" y="5282" font-size="24" fill="#555">has</text>
+<text x="794" y="5282" font-size="24" fill="#555">hour</text>
 <line x1="800" x2="1020" y1="5444.0" y2="5444.0" stroke="#9bd"/>
-<path d="M181 577 C163 547 140 537 120 537 C85 539 60 577 60 617 C60 662 93 687 120 690 C161 690 161 615 181 577 C201 617 233 655 264 677" transform="translate(874.36 5290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M77 275 C77 275 95 302 92 319 C89 337 60 359 60 359 M165 660 C155 480 235 420 345 440" transform="translate(865.45 5290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1040" y="5250" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1054" y="5282" font-size="24" fill="#555">the</text>
+<text x="1054" y="5282" font-size="24" fill="#555">day</text>
 <line x1="1060" x2="1280" y1="5444.0" y2="5444.0" stroke="#9bd"/>
-<path d="M60 700 L260 480 M200 630 L260 480" transform="translate(1134.8 5290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 550 L280 550 C280 470 240 420 170 420 C100 420 60 480 60 560 C60 640 100 700 180 700 C225 700 260 680 285 650" transform="translate(1132.05 5290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1300" y="5250" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1314" y="5282" font-size="24" fill="#555">to</text>
+<text x="1314" y="5282" font-size="24" fill="#555">month</text>
 <line x1="1320" x2="1540" y1="5444.0" y2="5444.0" stroke="#9bd"/>
-<path d="M60 700 L260 480" transform="translate(1394.8 5290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 520 L180 520 M60 590 L160 590 M190 690 L260 540 L310 570" transform="translate(1389.3 5290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="0" y="5500" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="14" y="5532" font-size="24" fill="#555">of</text>
+<text x="14" y="5532" font-size="24" fill="#555">year</text>
 <line x1="20" x2="240" y1="5694.0" y2="5694.0" stroke="#9bd"/>
-<path d="M60 350 C220 450 220 600 60 730" transform="translate(99.2 5540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 500 L62 506 M60 610 L62 616 M160 660 C150 480 230 420 340 440" transform="translate(86.0 5540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="260" y="5500" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="274" y="5532" font-size="24" fill="#555">and</text>
+<text x="274" y="5532" font-size="24" fill="#555">would be</text>
 <line x1="280" x2="500" y1="5694.0" y2="5694.0" stroke="#9bd"/>
-<path d="M230 440 C130 390 60 470 100 520 C120 550 170 550 200 545 C120 540 60 580 70 630 C90 710 190 700 240 660 M150 370 L150 750" transform="translate(357.0 5540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M70 470 C60 620 90 690 140 680 C200 660 220 560 230 470 M320 700 L520 480 C520 480 499 449 474 453 C457 456 445 468 443 485 C440 506 463 539 463 539 M670 250 C630 430 610 560 630 640 C670 750 810 690 800 580 C790 480 670 500 630 610" transform="translate(294.3 5540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="520" y="5500" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="534" y="5532" font-size="24" fill="#555">you</text>
+<text x="534" y="5532" font-size="24" fill="#555">would</text>
 <line x1="540" x2="760" y1="5694.0" y2="5694.0" stroke="#9bd"/>
-<path d="M70 470 C60 620 90 690 140 680 C200 660 220 560 230 470" transform="translate(617.0 5540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M70 470 C60 620 90 690 140 680 C200 660 220 560 230 470 M320 700 L520 480 C520 480 499 449 474 453 C457 456 445 468 443 485 C440 506 463 539 463 539" transform="translate(586.2 5540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="780" y="5500" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="794" y="5532" font-size="24" fill="#555">that</text>
+<text x="794" y="5532" font-size="24" fill="#555">wouldn't</text>
 <line x1="800" x2="1020" y1="5694.0" y2="5694.0" stroke="#9bd"/>
-<path d="M60 700 L260 480 M200 630 L260 480 M350 700 L550 480" transform="translate(842.9 5540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M70 470 C60 620 90 690 140 680 C200 660 220 560 230 470 M290 700 L490 480 C490 480 469 449 444 453 C427 456 415 468 413 485 C410 506 433 539 433 539 M550 690 L670 690 L750 580" transform="translate(820.9 5540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1040" y="5500" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1054" y="5532" font-size="24" fill="#555">think</text>
+<text x="1054" y="5532" font-size="24" fill="#555">has</text>
 <line x1="1060" x2="1280" y1="5694.0" y2="5694.0" stroke="#9bd"/>
-<path d="M60 700 L260 480 M200 630 L260 480 M550 420 L350 550 L550 680" transform="translate(1102.9 5540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110 390 C220 340 300 430 270 560 C240 700 90 720 90 620 C90 540 200 520 265 575" transform="translate(1130.4 5540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1300" y="5500" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1314" y="5532" font-size="24" fill="#555">thing</text>
+<text x="1314" y="5532" font-size="24" fill="#555">the</text>
 <line x1="1320" x2="1540" y1="5694.0" y2="5694.0" stroke="#9bd"/>
-<path d="M60 680 L140 480 L370 480 C303 500 224 540 219 600 C213 660 300 680 370 660" transform="translate(1382.7 5540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 700 L260 480 L200 630" transform="translate(1394.8 5540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="0" y="5750" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="14" y="5782" font-size="24" fill="#555">not</text>
+<text x="14" y="5782" font-size="24" fill="#555">to</text>
 <line x1="20" x2="240" y1="5944.0" y2="5944.0" stroke="#9bd"/>
-<path d="M60 690 L180 690 L260 580" transform="translate(94.8 5790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 700 L260 480 C252 540 268 568 302 564 C338 560 366 526 382 480" transform="translate(81.6 5790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="260" y="5750" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="274" y="5782" font-size="24" fill="#555">there</text>
+<text x="274" y="5782" font-size="24" fill="#555">of</text>
 <line x1="280" x2="500" y1="5944.0" y2="5944.0" stroke="#9bd"/>
-<path d="M60 700 L260 480 M200 630 L260 480 M360 660 C350 480 430 420 540 440" transform="translate(324.0 5790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 350 C220 450 220 600 60 730" transform="translate(359.2 5790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="520" y="5750" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="534" y="5782" font-size="24" fill="#555">this</text>
+<text x="534" y="5782" font-size="24" fill="#555">and</text>
 <line x1="540" x2="760" y1="5944.0" y2="5944.0" stroke="#9bd"/>
-<path d="M60 700 L130 480 L230 590 L330 480 L400 700" transform="translate(599.4 5790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M230 440 C130 390 60 470 100 520 C120 550 170 550 200 545 C120 540 60 580 70 630 C90 710 190 700 240 660 M150 370 L150 750" transform="translate(617.0 5790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="780" y="5750" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="794" y="5782" font-size="24" fill="#555">they</text>
+<text x="794" y="5782" font-size="24" fill="#555">you</text>
 <line x1="800" x2="1020" y1="5944.0" y2="5944.0" stroke="#9bd"/>
-<path d="M60 700 L260 480 M200 630 L260 480 M460 420 C390 420 350 480 350 550 C350 630 390 690 460 690 C530 690 570 630 570 550 C570 480 530 420 460 420 Z M350 550 L570 550" transform="translate(840.7 5790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M70 470 C60 620 90 690 140 680 C200 660 220 560 230 470" transform="translate(877.0 5790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1040" y="5750" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1054" y="5782" font-size="24" fill="#555">are</text>
+<text x="1054" y="5782" font-size="24" fill="#555">that</text>
 <line x1="1060" x2="1280" y1="5944.0" y2="5944.0" stroke="#9bd"/>
-<path d="M70 660 C60 480 140 420 250 440" transform="translate(1137.0 5790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 700 L60 480 L280 480 L280 700" transform="translate(1132.6 5790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1300" y="5750" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1314" y="5782" font-size="24" fill="#555">is</text>
+<text x="1314" y="5782" font-size="24" fill="#555">think</text>
 <line x1="1320" x2="1540" y1="5944.0" y2="5944.0" stroke="#9bd"/>
-<path d="M60 500 L240 640" transform="translate(1397.0 5790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 700 L260 480 L200 630 M550 420 L350 550 L550 680" transform="translate(1362.9 5790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="0" y="6000" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="14" y="6032" font-size="24" fill="#555">be</text>
+<text x="14" y="6032" font-size="24" fill="#555">thing</text>
 <line x1="20" x2="240" y1="6194.0" y2="6194.0" stroke="#9bd"/>
-<path d="M130 250 C90 430 70 560 90 640 C130 750 270 690 260 580 C250 480 130 500 90 610" transform="translate(94.8 6040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40 690 L160 450 C260 380 380 450 380 570 C380 700 250 740 160 660" transform="translate(81.6 6040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="260" y="6000" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="274" y="6032" font-size="24" fill="#555">we</text>
+<text x="274" y="6032" font-size="24" fill="#555">not</text>
 <line x1="280" x2="500" y1="6194.0" y2="6194.0" stroke="#9bd"/>
-<path d="M70 470 C60 620 90 690 140 680 C200 660 220 560 230 470 M320 500 L322 506" transform="translate(347.98 6040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 690 L180 690 L260 580" transform="translate(354.8 6040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="520" y="6000" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="534" y="6032" font-size="24" fill="#555">he</text>
+<text x="534" y="6032" font-size="24" fill="#555">there</text>
 <line x1="540" x2="760" y1="6194.0" y2="6194.0" stroke="#9bd"/>
-<path d="M77 275 C77 275 95 302 92 319 C89 337 60 359 60 359" transform="translate(632.95 6040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 700 L260 480 L200 630 M360 660 C350 480 430 420 540 440" transform="translate(584.0 6040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="780" y="6000" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="794" y="6032" font-size="24" fill="#555">she</text>
+<text x="794" y="6032" font-size="24" fill="#555">this</text>
 <line x1="800" x2="1020" y1="6194.0" y2="6194.0" stroke="#9bd"/>
-<path d="M60 380 L170 690 L190 560" transform="translate(881.4 6040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 700 L130 480 L230 590 L330 480 L400 700" transform="translate(859.4 6040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1040" y="6000" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1054" y="6032" font-size="24" fill="#555">his</text>
+<text x="1054" y="6032" font-size="24" fill="#555">they</text>
 <line x1="1060" x2="1280" y1="6194.0" y2="6194.0" stroke="#9bd"/>
-<path d="M77 275 C77 275 95 302 92 319 C89 337 60 359 60 359 M185 500 L365 640" transform="translate(1123.25 6040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 700 L260 480 L200 630 M350 550 L570 550 C570 470 530 420 460 420 C390 420 350 480 350 560 C350 640 390 700 470 700 C515 700 550 680 575 650" transform="translate(1100.15 6040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1300" y="6000" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="1314" y="6032" font-size="24" fill="#555">he doesn't</text>
+<text x="1314" y="6032" font-size="24" fill="#555">are</text>
 <line x1="1320" x2="1540" y1="6194.0" y2="6194.0" stroke="#9bd"/>
-<path d="M77 275 C77 275 95 302 92 319 C89 337 60 359 60 359 M185 500 L215 690 L355 690 L455 520" transform="translate(1373.35 6040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M70 660 C60 480 140 420 250 440" transform="translate(1397.0 6040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="0" y="6250" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="14" y="6282" font-size="24" fill="#555">she doesn't</text>
+<text x="14" y="6282" font-size="24" fill="#555">is</text>
 <line x1="20" x2="240" y1="6444.0" y2="6444.0" stroke="#9bd"/>
-<path d="M60 380 L170 690 L190 560 M280 500 L310 690 L450 690 L550 520" transform="translate(62.900000000000006 6290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 520 L220 696" transform="translate(99.2 6290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="260" y="6250" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="274" y="6282" font-size="24" fill="#555">it's</text>
+<text x="274" y="6282" font-size="24" fill="#555">be</text>
 <line x1="280" x2="500" y1="6444.0" y2="6444.0" stroke="#9bd"/>
-<path d="M110 500 C80 500 60 520 60 550 C60 580 80 600 110 600 C140 600 160 580 160 550 C160 520 140 500 110 500 Z M410 480 L250 680 M314 600 L390 680" transform="translate(338.3 6290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M130 250 C90 430 70 560 90 640 C130 750 270 690 260 580 C250 480 130 500 90 610" transform="translate(354.8 6290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="520" y="6250" width="260" height="250" fill="none" stroke="#ddd"/>
-<text x="534" y="6282" font-size="24" fill="#555">isn't</text>
+<text x="534" y="6282" font-size="24" fill="#555">we</text>
 <line x1="540" x2="760" y1="6444.0" y2="6444.0" stroke="#9bd"/>
-<path d="M60 500 L240 640 M330 690 L450 690 L530 580" transform="translate(585.1 6290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M70 470 C60 620 90 690 140 680 C200 660 220 560 230 470 M320 500 L322 506" transform="translate(607.98 6290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="780" y="6250" width="260" height="250" fill="none" stroke="#ddd"/>
+<text x="794" y="6282" font-size="24" fill="#555">he</text>
+<line x1="800" x2="1020" y1="6444.0" y2="6444.0" stroke="#9bd"/>
+<path d="M77 275 C77 275 95 302 92 319 C89 337 60 359 60 359" transform="translate(892.95 6290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1040" y="6250" width="260" height="250" fill="none" stroke="#ddd"/>
+<text x="1054" y="6282" font-size="24" fill="#555">she</text>
+<line x1="1060" x2="1280" y1="6444.0" y2="6444.0" stroke="#9bd"/>
+<path d="M290 250 C230 220 195 280 185 380 L155 760 C145 880 110 910 50 885" transform="translate(1131.5 6290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1300" y="6250" width="260" height="250" fill="none" stroke="#ddd"/>
+<text x="1314" y="6282" font-size="24" fill="#555">his</text>
+<line x1="1320" x2="1540" y1="6444.0" y2="6444.0" stroke="#9bd"/>
+<path d="M77 275 C77 275 95 302 92 319 C89 337 60 359 60 359 M185 520 L345 696" transform="translate(1385.45 6290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0" y="6500" width="260" height="250" fill="none" stroke="#ddd"/>
+<text x="14" y="6532" font-size="24" fill="#555">he doesn't</text>
+<line x1="20" x2="240" y1="6694.0" y2="6694.0" stroke="#9bd"/>
+<path d="M77 275 C77 275 95 302 92 319 C89 337 60 359 60 359 M185 500 L185 690 L445 690 L445 500" transform="translate(74.45 6540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="260" y="6500" width="260" height="250" fill="none" stroke="#ddd"/>
+<text x="274" y="6532" font-size="24" fill="#555">she doesn't</text>
+<line x1="280" x2="500" y1="6694.0" y2="6694.0" stroke="#9bd"/>
+<path d="M290 250 C230 220 195 280 185 380 L155 760 C145 880 110 910 50 885 M380 500 L380 690 L640 690 L640 500" transform="translate(313.0 6540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="520" y="6500" width="260" height="250" fill="none" stroke="#ddd"/>
+<text x="534" y="6532" font-size="24" fill="#555">it's</text>
+<line x1="540" x2="760" y1="6694.0" y2="6694.0" stroke="#9bd"/>
+<path d="M110 500 C80 500 60 520 60 550 C60 580 80 600 110 600 C140 600 160 580 160 550 C160 520 140 500 110 500 Z M250 700 L450 480 M290 590 L410 590" transform="translate(593.9 6540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="780" y="6500" width="260" height="250" fill="none" stroke="#ddd"/>
+<text x="794" y="6532" font-size="24" fill="#555">isn't</text>
+<line x1="800" x2="1020" y1="6694.0" y2="6694.0" stroke="#9bd"/>
+<path d="M60 520 L220 696 M310 690 L430 690 L510 580" transform="translate(847.3 6540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1040" y="6500" width="260" height="250" fill="none" stroke="#ddd"/>
+<text x="1054" y="6532" font-size="24" fill="#555">@</text>
+<line x1="1060" x2="1280" y1="6694.0" y2="6694.0" stroke="#9bd"/>
+<path d="M270 550 C270 517 243 490 210 490 C177 490 150 517 150 550 C150 583 177 610 210 610 C243 610 270 583 270 550 Z M270 490 L270 570 C270 625 360 625 360 550 C360 467 293 400 210 400 C127 400 60 467 60 550 C60 633 127 700 210 700 C250 700 285 690 310 672" transform="translate(1123.8 6540) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

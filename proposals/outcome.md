@@ -24,10 +24,23 @@
 - that = th then t (later added as th then æ)
 - Dropping sl, fr, tr, rt
 
-## Still open
+## Later changes
 
-- Suggestion 3: write mn/nm, -ed/t, n't/nt, n/m and f/v ten times each, fast, read them a day
-  later, and change the ones you misread (bottom of `compare_2_3.png`).
+- Suggestion 3 (handwriting test): covered by real writing instead of the ten-times drill. n/m and
+  mn/nm held up, f/v is close (keep f small), and j/f was confused, so j was redrawn. Change other
+  pairs only if you misread them yourself.
+- ks and kt are blends again, drawn as `x` and `k`; ld added as `d`; sp, dr and mp added.
+- The goat vowel (and `no`) is a plain `o`, without the bar.
 
 The comparison sheets, `symbols_proposed.json` and `preview_proposed.svg` show what was proposed,
 not what was approved. `symbols.backup-*.json` here is the file from before these changes.
+
+## Latin and IPA shapes (2026-12-30)
+
+- th and thr stored as one stroke, matching how they are written.
+- eɪ = print e (on trial); ɑː and on = a; ng = backwards c (-ning and thing follow).
+- aʊ = w; did = N; z = z; sh = ʃ; -cious = ʃ with a line through it.
+- ts = the t stroke with a line through it; sl = l with a line through the upright.
+- ks stays x and kt stays k.
+- has = the have sign; haven't and hasn't = have with a horizontal line on top, in one stroke (replaces the tail).
+- has to = the have to sign.
