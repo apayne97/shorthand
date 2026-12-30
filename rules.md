@@ -12,6 +12,9 @@
 - There are no separate signs: write w as the uː sign and y as the iː dot.
 - The wɪ and wʌ signs stay.
 
+## Dropping I
+- A verb with no subject written is first person singular: leave out "I" (can't = I can't).
+
 ## Short words
 - on: just the ɑː vowel.
 - no: just the oʊ vowel.
@@ -52,3 +55,4 @@
 - doesn't: use the don't sign
 - it's, its: ɪ then ts
 - isn't: s then the n't sign
+- can't: k then the n't sign

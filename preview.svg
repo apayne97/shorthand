@@ -391,7 +391,7 @@
 <rect x="260" y="4000" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="274" y="4032" font-size="24" fill="#555">can't</text>
 <line x1="280" x2="500" y1="4194.0" y2="4194.0" stroke="#9bd"/>
-<path d="M260 420 L60 550 L260 680 M170 560 L260 560 M250 690 L360 690 L440 580" transform="translate(335.0 4040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M260 420 L60 550 L260 680 M350 690 L470 690 L550 580" transform="translate(322.9 4040) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="520" y="4000" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="534" y="4032" font-size="24" fill="#555">for</text>
 <line x1="540" x2="760" y1="4194.0" y2="4194.0" stroke="#9bd"/>
