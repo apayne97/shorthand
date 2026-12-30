@@ -18,7 +18,8 @@
 ## Short words
 - on: just the ɑː vowel.
 - no: just the oʊ vowel.
-- it and in: spell out (ɪ then t, ɪ then n).
+- it: spell out (ɪ then t).
+- in: just n.
 - to: t with a very small uː hanging from its top.
 
 ## Brief forms
@@ -49,7 +50,7 @@
 - would be: uː d b
 - again: ʌ g
 - against: g st
-- between: b t
+- between: the but sign then uː
 - of course: v k
 - do: d
 - won't: a box with its right side missing (also in he won't, she won't)
@@ -61,6 +62,7 @@
 - haven't, hasn't: the have sign with a horizontal line on top, joined in one stroke
 - any: n iː
 - anything: n iː then thing
+- -ty, -py, -ly: t, p or l followed by the iː dot
 - thanks: th ks
 - but: the b sign with a short line through the upright
 - it is: the ts sign
