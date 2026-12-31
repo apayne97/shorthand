@@ -519,7 +519,7 @@
 <rect x="780" y="5250" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="794" y="5282" font-size="24" fill="#555">against</text>
 <line x1="800" x2="1020" y1="5444.0" y2="5444.0" stroke="#9bd"/>
-<path d="M280 440 C180 370 60 440 60 560 C60 690 190 730 280 650 M370 520 L530 696 L690 520" transform="translate(827.5 5290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 660 L150 470 L240 660 M550 440 C450 370 330 440 330 560 C330 690 460 730 550 650 M640 520 L800 696 L960 520" transform="translate(797.8 5290) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1040" y="5250" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="1054" y="5282" font-size="24" fill="#555">of course</text>
 <line x1="1060" x2="1280" y1="5444.0" y2="5444.0" stroke="#9bd"/>
@@ -655,7 +655,7 @@
 <rect x="260" y="6750" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="274" y="6782" font-size="24" fill="#555">it's</text>
 <line x1="280" x2="500" y1="6944.0" y2="6944.0" stroke="#9bd"/>
-<path d="M110 500 C80 500 60 520 60 550 C60 580 80 600 110 600 C140 600 160 580 160 550 C160 520 140 500 110 500 Z M250 700 L450 480 M290 590 L410 590" transform="translate(333.9 6790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 700 L260 480 M100 590 L220 590" transform="translate(354.8 6790) scale(0.22)" fill="none" stroke="black" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="520" y="6750" width="260" height="250" fill="none" stroke="#ddd"/>
 <text x="534" y="6782" font-size="24" fill="#555">isn't</text>
 <line x1="540" x2="760" y1="6944.0" y2="6944.0" stroke="#9bd"/>

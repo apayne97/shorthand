@@ -1,9 +1,12 @@
 # Writing rules
 
 ## Vowels
-- Drop only schwa (the a in "about", the e in "taken").
+- Drop only schwa (the a in "about", the e in "taken"), except as noted under Beginnings.
 - Write every other vowel.
 - In names and unfamiliar words, write all vowels.
+- Do not write ɪ before ng: the ng sign already says "ing" (sing = s ng).
+- The vowel in thought and law is ɑː, the same as in father (cot and caught sound alike).
+- The vowel in nurse and bird is just r (nurse = n r s).
 
 ## s and z
 - Write /z/ as s. Use z only when it tells two words apart (as in zoo and Sue).
@@ -49,14 +52,13 @@
 - would: uː d
 - would be: uː d b
 - again: ʌ g
-- against: g st
+- against: ʌ g st
 - between: the but sign then uː
 - of course: v k
 - do: d
 - won't: a box with its right side missing (also in he won't, she won't)
 - he doesn't, she doesn't: h or sh then the don't sign
 - doesn't: use the don't sign
-- it's, its: ɪ then ts
 - has: the have sign
 - has to: the have to sign
 - haven't, hasn't: the have sign with a horizontal line on top, joined in one stroke
@@ -65,10 +67,22 @@
 - -ty, -py, -ly: t, p or l followed by the iː dot
 - thanks: th ks
 - but: the b sign with a short line through the upright
-- it is: the ts sign
+- it is, it's, its: the ts sign
 - isn't: s then the n't sign
 - aren't: r then the n't sign
 - can't: k then the n't sign
+
+## Beginnings
+These blends never start an English word, so at the start of a longer word they stand for
+a beginning. On their own they keep their usual meaning (nt alone is "not").
+- ex-: ks (expect)
+- inter-: nt (internal)
+- con-, com-: kt (contain, complete)
+- trans-: ts (transfer)
+- dis-: ds (display)
+
+Keep a schwa that starts a word if nt, ks, kt, ts or ds comes right after it: write it as
+uh (until = uh nt ih l), so it is not read as a beginning.
 
 ## Capitals and names
 - Write ^ to capitalize a word.
